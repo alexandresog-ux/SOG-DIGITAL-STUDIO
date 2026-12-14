@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install
+        run: npm install --no-fund --no-audit
+      - name: HTML lint
+        run: npm run lint
+
+  # Optionnel : tests E2E (décommenter après `npx playwright install --with-deps chromium`)
+  # e2e:
+  #   runs-on: ubuntu-latest
+  #   steps:
+  #     - uses: actions/checkout@v4
+  #     - uses: actions/setup-node@v4
+  #       with:
+  #         node-version: "20"
+  #     - run: npm install --no-fund --no-audit
+  #     - run: npx playwright install --with-deps chromium
+  #     - run: npx playwright test

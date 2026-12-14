@@ -1,0 +1,16 @@
+{
+  "extends": ["htmlhint:recommended"],
+  "rules": {
+    "tag-pair": true,
+    "attr-value-double-quotes": true,
+    "id-unique": true,
+    "src-not-empty": true,
+    "title-require": true,
+    "doctype-first": true,
+    "charencoding": true,
+    "spec-char-escape": false,
+    "attr-no-duplication": true,
+    "empty-tag-not-self-closed": true,
+    "head-script-disabled": false
+  }
+}

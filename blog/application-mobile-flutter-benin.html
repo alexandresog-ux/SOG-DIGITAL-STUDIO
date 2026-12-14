@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Développer une application mobile Flutter au Bénin : avantages, délais, coûts et différence avec React Native ou Kotlin.">
+<title>Application mobile Flutter Bénin : guide — SOG Digital Studio</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%233b82f6'/><stop offset='1' stop-color='%2300d4ff'/></linearGradient></defs><rect width='100' height='100' rx='22' fill='url(%23g)'/><text x='50' y='63' font-size='38' font-weight='800' text-anchor='middle' fill='%23fff' font-family='Segoe UI,sans-serif' letter-spacing='-2'>SOG</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#050508;--ink-soft:#0e0e14;--ink-mid:#1a1a24;--white:#fff;--white-80:rgba(255,255,255,.8);--white-06:rgba(255,255,255,.06);--blue:#3b82f6;--blue-bright:#60a5fa;--neon:#00d4ff;--gray-light:#9ca3af;--border:rgba(255,255,255,.08);--font-display:'Syne',sans-serif;--font-body:'DM Sans',sans-serif}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--ink);color:var(--white);font-family:var(--font-body);line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:48px 20px 80px;position:relative;z-index:1}
+.back{display:inline-flex;gap:8px;color:var(--gray-light);text-decoration:none;font-size:.85rem;margin-bottom:28px}
+.back:hover{color:var(--blue-bright)}
+.meta{font-size:.75rem;color:var(--gray-light);margin-bottom:20px}
+h1{font-family:var(--font-display);font-size:clamp(1.7rem,4.5vw,2.4rem);font-weight:800;line-height:1.15;letter-spacing:-.03em;margin-bottom:16px}
+.hl{background:linear-gradient(135deg,var(--blue-bright),var(--neon));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.lead{color:var(--white-80);font-size:1.02rem;font-weight:300;margin-bottom:32px}
+h2{font-family:var(--font-display);font-size:1.3rem;font-weight:700;margin:40px 0 14px}
+p{margin-bottom:14px;color:var(--white-80);font-size:.95rem}
+ul{margin:0 0 18px 1.2em;color:var(--white-80);font-size:.93rem}
+li{margin-bottom:8px}
+strong{color:var(--white)}
+.callout{background:linear-gradient(145deg,var(--ink-mid),var(--ink-soft));border:1px solid var(--border);border-left:3px solid var(--neon);border-radius:12px;padding:18px 20px;margin:24px 0;font-size:.9rem;color:var(--white-80)}
+table{width:100%;border-collapse:collapse;margin:20px 0 28px;font-size:.88rem}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--border)}
+th{background:var(--white-06);font-family:var(--font-display);font-weight:700;color:var(--blue-bright);font-size:.78rem;text-transform:uppercase;letter-spacing:.04em}
+td{color:var(--white-80)}
+.cta-box{margin-top:44px;padding:32px 24px;text-align:center;background:linear-gradient(145deg,rgba(59,130,246,.12),rgba(0,212,255,.05));border:1px solid rgba(59,130,246,.3);border-radius:20px}
+.cta-box h2{margin-top:0}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:99px;font-size:.9rem;font-weight:500;text-decoration:none;transition:all .25s}
+.btn-wa{background:#25d366;color:#fff}
+.btn-wa:hover{transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--white-80);border:1px solid var(--border)}
+.btn-ghost:hover{border-color:rgba(59,130,246,.4);color:#fff}
+.related{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:36px}
+.related a{display:block;background:var(--white-06);border:1px solid var(--border);border-radius:14px;padding:16px;text-decoration:none;color:var(--white-80);font-size:.85rem;transition:all .2s}
+.related a:hover{border-color:rgba(59,130,246,.35);color:#fff}
+.related a strong{display:block;color:var(--blue-bright);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:6px;font-weight:600}
+footer{text-align:center;margin-top:56px;font-size:.75rem;color:var(--gray-light)}
+footer a{color:var(--gray-light)}
+@media(max-width:600px){.related{grid-template-columns:1fr}table{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a href="../sog-digital-studio.html" class="back">← SOG Digital Studio</a>
+  <div class="meta">Mobile · Flutter / React Native / Kotlin · 2026</div>
+  <h1>Application mobile <span class="hl">Flutter</span> au Bénin : quand, pourquoi, combien ?</h1>
+  <p class="lead">Une app iOS + Android sans double budget : c’est l’promesse de Flutter. Voici quand c’est le bon choix — et quand une alternative est préférable.</p>
+
+  <h2>Flutter en bref</h2>
+  <ul>
+    <li><strong>Un seul code</strong> pour iOS et Android (Dart)</li>
+    <li><strong>Performance native</strong> proche, animations fluides</li>
+    <li><strong>Écosystème riche</strong> : paiement, notifications, caméra, Maps</li>
+    <li>Ideal pour : marketplaces, apps de livraison, outils métier, contenus</li>
+  </ul>
+
+  <h2>Flutter vs React Native vs Android natif</h2>
+  <table>
+    <thead><tr><th>Critère</th><th>Flutter</th><th>React Native</th><th>Kotlin natif</th></tr></thead>
+    <tbody>
+      <tr><td>Plateformes</td><td>iOS + Android</td><td>iOS + Android</td><td>Android seul</td></tr>
+      <tr><td>Langage</td><td>Dart</td><td>JavaScript / TS</td><td>Kotlin</td></tr>
+      <tr><td>Performance</td><td>Très bonne</td><td>Bonne</td><td>Maximale (Android)</td></tr>
+      <tr><td>Idéal si…</td><td>Vous voulez les 2 stores, design custom</td><td>Équipe JS déjà en place</td><td>App Android intensive (jeu, OEM)</td></tr>
+      <tr><td>Exemple projet SOG</td><td>ALIAFRICA, Bénin Market</td><td>ADUNA (monorepo)</td><td>—</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Délais et budgets réalistes</h2>
+  <table>
+    <thead><tr><th>Type d’app</th><th>Délai</th><th>Budget indicatif</th></tr></thead>
+    <tbody>
+      <tr><td>MVP simple (catalogue, compte, notif)</td><td>4-6 semaines</td><td>1M – 1,8M FCFA</td></tr>
+      <tr><td>Marketplace / e-com multi-acteurs</td><td>8-12 semaines</td><td>2M – 4M+ FCFA</td></tr>
+      <tr><td>Fintech / super-app</td><td>3-6 mois</td><td>Devis au périmètre</td></tr>
+    </tbody>
+  </table>
+  <p>Les montants varient selon auth, paiement, chat temps réel, admin back-office. Un cahier des charges signé avant le dev évite les dérives.</p>
+
+  <div class="callout">
+    📱 <strong>Avant de coder :</strong> validez l’idée avec une landing page + liste d’attente (2-3 semaines) ou un prototype cliquable. Inutile de dépenser 2M sur une intuition non testée.
+  </div>
+
+  <h2>Ce que nous livrons</h2>
+  <ul>
+    <li>Maquettes Figma → dev → tests sur devices réels</li>
+    <li>Déploiement Play Store + App Store (ou TestFlight / Internal testing)</li>
+    <li>Dashboard admin associé si besoin</li>
+    <li>Code source et comptes stores <strong>à votre nom</strong></li>
+  </ul>
+
+  <div class="cta-box">
+    <h2>Discutons de votre app</h2>
+    <p>Idée, périmètre, fourchette de prix et délai — en 24h.</p>
+    <div class="btns">
+      <a href="https://wa.me/2290148411414?text=Bonjour%20Alexandre%2C%20j%27ai%20une%20id%C3%A9e%20d%27application%20mobile" target="_blank" class="btn btn-wa">💬 Présenter mon idée</a>
+      <a href="../sog-digital-studio.html#pricing" class="btn btn-ghost">Formule Sur-mesure →</a>
+    </div>
+  </div>
+
+  <div class="related">
+    <a href="automatisation-whatsapp-entreprise.html"><strong>Guide</strong>Automatisation WhatsApp IA</a>
+    <a href="prix-site-web-cotonou-2026.html"><strong>Guide</strong>Prix site web Cotonou</a>
+  </div>
+
+  <footer>
+    © <span id="y"></span> <a href="../sog-digital-studio.html">SOG Digital Studio</a> — Alexandre SOGNON
+  </footer>
+</div>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>

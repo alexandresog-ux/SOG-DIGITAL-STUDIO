@@ -1,0 +1,16 @@
+{
+  "name": "sog-digital-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site vitrine SOG Digital Studio — Alexandre SOGNON",
+  "scripts": {
+    "lint": "htmlhint \"*.html\" \"blog/*.html\"",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "serve": "npx --yes serve . -l 8080"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "htmlhint": "^1.1.4"
+  }
+}

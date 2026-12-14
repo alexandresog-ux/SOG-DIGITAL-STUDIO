@@ -1,0 +1,21 @@
+# Dépendances locales
+node_modules/
+package-lock.json
+.playwright/
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Environnement
+.env
+.env.local

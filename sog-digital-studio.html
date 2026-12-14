@@ -1,0 +1,2771 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SOG Digital Studio — Alexandre SOGNON. Nous transformons les entreprises locales en marques digitales modernes. Sites web, e-commerce, branding, IA.">
+<title>SOG Digital Studio — Alexandre SOGNON</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%233b82f6'/><stop offset='1' stop-color='%2300d4ff'/></linearGradient></defs><rect width='100' height='100' rx='22' fill='url(%23g)'/><text x='50' y='63' font-size='38' font-weight='800' text-anchor='middle' fill='%23fff' font-family='Segoe UI,sans-serif' letter-spacing='-2'>SOG</text></svg>">
+<meta property="og:title" content="SOG Digital Studio — Alexandre SOGNON">
+<meta property="og:description" content="Nous transformons les entreprises locales en marques digitales modernes. Sites web, e-commerce, branding, IA.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SOG Digital Studio — votre business transformé en marque digitale">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SOG Digital Studio — Alexandre SOGNON">
+<meta name="twitter:description" content="Nous transformons les entreprises locales en marques digitales modernes. Sites web, e-commerce, branding, IA.">
+<meta name="twitter:image" content="og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "SOG Digital Studio",
+  "description": "Nous transformons les entreprises locales en marques digitales modernes. Sites web, e-commerce, branding, IA.",
+  "telephone": "+2290148411414",
+  "email": "alexandresognon69@gmail.com",
+  "founder": {
+    "@type": "Person",
+    "name": "Alexandre SOGNON"
+  },
+  "areaServed": ["Bénin", "Togo", "Ghana", "Nigeria", "Sénégal", "Côte d'Ivoire"],
+  "serviceType": ["Création de sites web", "E-commerce", "Branding", "Automatisations IA", "UI/UX Design", "Portfolios", "Plateformes digitales", "Accompagnement digital"]
+}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<!-- GA4 : Measurement ID G-NDEDPK1FCH -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NDEDPK1FCH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-NDEDPK1FCH');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #050508;
+  --ink-soft: #0e0e14;
+  --ink-mid: #1a1a24;
+  --white: #ffffff;
+  --white-80: rgba(255,255,255,0.80);
+  --white-40: rgba(255,255,255,0.40);
+  --white-12: rgba(255,255,255,0.12);
+  --white-06: rgba(255,255,255,0.06);
+  --blue: #3b82f6;
+  --blue-bright: #60a5fa;
+  --blue-glow: rgba(59,130,246,0.25);
+  --blue-dim: rgba(59,130,246,0.08);
+  --neon: #00d4ff;
+  --neon-dim: rgba(0,212,255,0.12);
+  --gold: #f0c040;
+  --gray: #6b7280;
+  --gray-light: #9ca3af;
+  --border: rgba(255,255,255,0.08);
+  --border-hover: rgba(59,130,246,0.35);
+
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  --radius-sm: 8px;
+  --radius: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 36px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+
+.light-theme {
+  --ink: #f8f9fc;
+  --ink-soft: #eef0f5;
+  --ink-mid: #e2e5ed;
+  --white: #1a1a2e;
+  --white-80: rgba(26,26,46,0.85);
+  --white-40: rgba(26,26,46,0.50);
+  --white-12: rgba(26,26,46,0.12);
+  --white-06: rgba(26,26,46,0.06);
+  --gray: #6b7280;
+  --gray-light: #374151;
+  --border: rgba(0,0,0,0.10);
+  --border-hover: rgba(59,130,246,0.40);
+}
+
+.light-theme body::before { opacity: 0.15; }
+.light-theme .grid-bg {
+  background-image:
+    linear-gradient(rgba(0,0,0,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,0,0,0.03) 1px, transparent 1px);
+}
+
+
+.theme-toggle {
+  width: 36px; height: 36px;
+  background: var(--white-06);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  display: grid; place-items: center;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s;
+  flex-shrink: 0;
+}
+.theme-toggle:hover { background: var(--blue-dim); border-color: var(--border-hover); }
+.theme-toggle .icon-sun { display: none; }
+.theme-toggle .icon-moon { display: block; }
+.light-theme .theme-toggle .icon-sun { display: block; }
+.light-theme .theme-toggle .icon-moon { display: none; }
+
+body {
+  background: var(--ink);
+  color: var(--white);
+  font-family: var(--font-body);
+  font-weight: 400;
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--ink); }
+::-webkit-scrollbar-thumb { background: var(--blue); border-radius: 99px; }
+
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 9990;
+  opacity: 0.4;
+}
+
+
+.grid-bg {
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+  background-size: 60px 60px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+
+.cursor-glow {
+  position: fixed;
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(59,130,246,0.06) 0%, transparent 70%);
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  transition: left 0.6s var(--ease), top 0.6s var(--ease);
+  z-index: 1;
+}
+
+
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  padding: 18px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(5,5,8,0.7);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-bottom: 1px solid var(--border);
+  transition: background 0.4s;
+}
+
+.nav-logo {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.nav-logo .logo-mark {
+  width: 30px; height: 30px;
+  background: linear-gradient(135deg, var(--blue), var(--neon));
+  border-radius: 8px;
+  display: grid; place-items: center;
+  font-size: 0.75rem; font-weight: 800;
+  color: var(--ink);
+  flex-shrink: 0;
+}
+.nav-links {
+  display: flex; gap: 36px; list-style: none;
+}
+.nav-links a {
+  color: var(--gray-light);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--white); }
+
+.nav-cta {
+  background: var(--blue);
+  color: var(--white);
+  border: none;
+  border-radius: 99px;
+  padding: 9px 22px;
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 0 24px var(--blue-glow);
+}
+.nav-cta:hover {
+  background: var(--blue-bright);
+  transform: translateY(-1px);
+  box-shadow: 0 0 40px var(--blue-glow);
+}
+.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+.hamburger span { width: 24px; height: 2px; background: var(--white); border-radius: 2px; transition: 0.3s; }
+
+
+section { position: relative; z-index: 2; }
+
+
+.container { max-width: 1160px; margin: 0 auto; padding: 0 5%; word-wrap: break-word; overflow-wrap: break-word; }
+
+
+#hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 100px;
+  overflow: hidden;
+}
+
+.hero-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+  opacity: 0;
+  animation: orbFade 1.5s var(--ease) forwards;
+}
+.hero-orb-1 {
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, rgba(59,130,246,0.20) 0%, transparent 70%);
+  top: -100px; right: -100px;
+  animation-delay: 0.3s;
+}
+.hero-orb-2 {
+  width: 400px; height: 400px;
+  background: radial-gradient(circle, rgba(0,212,255,0.10) 0%, transparent 70%);
+  bottom: 50px; left: -80px;
+  animation-delay: 0.6s;
+}
+
+@keyframes orbFade { to { opacity: 1; } }
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  width: 100%;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--blue-dim);
+  border: 1px solid rgba(59,130,246,0.25);
+  border-radius: 99px;
+  padding: 6px 16px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--blue-bright);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: slideUp 0.8s var(--ease) 0.2s forwards;
+}
+.badge-dot {
+  width: 6px; height: 6px;
+  background: var(--neon);
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+@keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.5;transform:scale(1.4)} }
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 5.5vw, 4.2rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin-bottom: 22px;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: slideUp 0.9s var(--ease) 0.35s forwards;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+.hero-title .accent {
+  background: linear-gradient(135deg, var(--blue-bright), var(--neon));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-sub {
+  font-size: 1.05rem;
+  color: var(--white-80);
+  line-height: 1.65;
+  max-width: 480px;
+  margin-bottom: 36px;
+  font-weight: 300;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: slideUp 0.8s var(--ease) 0.5s forwards;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: slideUp 0.8s var(--ease) 0.65s forwards;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  background: var(--blue);
+  color: var(--white);
+  border: none;
+  border-radius: 99px;
+  padding: 14px 28px;
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.25s var(--ease);
+  box-shadow: 0 0 40px var(--blue-glow);
+  position: relative;
+  overflow: hidden;
+}
+.btn-primary::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.15), transparent);
+  border-radius: inherit;
+}
+.btn-primary:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 8px 50px var(--blue-glow);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  background: transparent;
+  color: var(--white-80);
+  border: 1px solid var(--border);
+  border-radius: 99px;
+  padding: 14px 24px;
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  font-weight: 400;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.25s;
+}
+.btn-secondary:hover {
+  background: var(--white-06);
+  border-color: var(--border-hover);
+  color: var(--white);
+  transform: translateY(-1px);
+}
+
+
+.hero-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  opacity: 0;
+  transform: scale(0.92);
+  animation: scaleIn 1s var(--ease) 0.4s forwards;
+}
+@keyframes scaleIn { to { opacity: 1; transform: scale(1); } }
+@keyframes slideUp { to { opacity: 1; transform: translateY(0); } }
+
+.hero-card {
+  position: relative;
+  width: 340px;
+  border-radius: var(--radius-xl);
+  background: linear-gradient(145deg, var(--ink-mid), var(--ink-soft));
+  border: 1px solid var(--border);
+  overflow: hidden;
+  box-shadow: 0 40px 100px rgba(0,0,0,0.6), 0 0 0 1px var(--border);
+}
+
+.hero-card-header {
+  padding: 28px 28px 20px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.hero-avatar {
+  width: 56px; height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--blue), var(--neon));
+  display: grid; place-items: center;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--ink);
+  flex-shrink: 0;
+  box-shadow: 0 0 30px var(--blue-glow);
+}
+.hero-card-name { font-family: var(--font-display); font-size: 1rem; font-weight: 700; }
+.hero-card-title { font-size: 0.75rem; color: var(--gray-light); margin-top: 2px; }
+
+.hero-card-body { padding: 22px 28px; }
+.metric-row { display: flex; gap: 16px; margin-bottom: 20px; }
+.metric {
+  flex: 1;
+  background: var(--white-06);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px;
+  text-align: center;
+}
+.metric-val { font-family: var(--font-display); font-size: 1.4rem; font-weight: 800; color: var(--blue-bright); }
+.metric-lbl { font-size: 0.65rem; color: var(--gray-light); margin-top: 3px; letter-spacing: 0.03em; text-transform: uppercase; }
+
+.skill-bars { display: flex; flex-direction: column; gap: 10px; }
+.skill-bar-row { display: flex; align-items: center; gap: 10px; font-size: 0.75rem; color: var(--gray-light); }
+.skill-bar-track {
+  flex: 1;
+  height: 4px;
+  background: var(--white-06);
+  border-radius: 99px;
+  overflow: hidden;
+}
+.skill-bar-fill {
+  height: 100%;
+  border-radius: 99px;
+  background: linear-gradient(90deg, var(--blue), var(--neon));
+  width: 0;
+  transition: width 1.5s var(--ease);
+}
+
+.floating-badge {
+  position: absolute;
+  background: var(--ink-mid);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  font-size: 0.72rem;
+  color: var(--white-80);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+  animation: float 4s ease-in-out infinite;
+}
+.floating-badge.badge-tl { top: -18px; left: -30px; animation-delay: 0s; }
+.floating-badge.badge-br { bottom: 20px; right: -30px; animation-delay: 1.5s; }
+@keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+.badge-icon { font-size: 1rem; }
+
+
+.marquee-section {
+  padding: 28px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+  background: var(--ink-soft);
+}
+.marquee-track {
+  display: flex;
+  gap: 60px;
+  animation: marqueeScroll 22s linear infinite;
+  width: max-content;
+}
+.marquee-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.8rem;
+  color: var(--gray);
+  white-space: nowrap;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.marquee-dot { width: 4px; height: 4px; background: var(--blue); border-radius: 50%; }
+@keyframes marqueeScroll { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+
+
+#about { padding: 120px 0 80px; }
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.section-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.section-eyebrow::before {
+  content: '';
+  width: 24px;
+  height: 2px;
+  background: var(--blue);
+  border-radius: 2px;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  margin-bottom: 20px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+.section-title .hl {
+  background: linear-gradient(135deg, var(--blue-bright), var(--neon));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.about-text {
+  color: var(--white-80);
+  font-size: 0.98rem;
+  line-height: 1.75;
+  font-weight: 300;
+  margin-bottom: 30px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.about-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.chip {
+  background: var(--white-06);
+  border: 1px solid var(--border);
+  border-radius: 99px;
+  padding: 6px 16px;
+  font-size: 0.78rem;
+  color: var(--white-80);
+  transition: all 0.2s;
+  cursor: default;
+}
+.chip:hover { background: var(--blue-dim); border-color: var(--border-hover); color: var(--blue-bright); }
+
+.about-visual { position: relative; }
+.about-image-frame {
+  border-radius: var(--radius-xl);
+  background: linear-gradient(145deg, var(--ink-mid), var(--ink-soft));
+  border: 1px solid var(--border);
+  padding: 30px;
+  box-shadow: 0 40px 80px rgba(0,0,0,0.5);
+  position: relative;
+  overflow: hidden;
+}
+.about-image-frame::before {
+  content: '';
+  position: absolute;
+  top: -50%; right: -50%;
+  width: 300px; height: 300px;
+  background: radial-gradient(circle, var(--blue-glow), transparent 70%);
+  border-radius: 50%;
+}
+
+.about-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.stat-card {
+  background: var(--white-06);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  transition: all 0.3s var(--ease);
+}
+.stat-card:hover {
+  background: var(--blue-dim);
+  border-color: var(--border-hover);
+  transform: translateY(-3px);
+}
+.stat-num {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--blue-bright);
+  line-height: 1;
+}
+.stat-unit { font-size: 1.2rem; color: var(--neon); }
+.stat-desc { font-size: 0.75rem; color: var(--gray-light); margin-top: 6px; letter-spacing: 0.02em; }
+
+
+#services { padding: 100px 0; }
+.services-header { text-align: center; max-width: 560px; margin: 0 auto 60px; }
+.services-header .section-eyebrow { justify-content: center; }
+.services-header .section-eyebrow::before { display: none; }
+
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+
+.service-card {
+  background: linear-gradient(145deg, var(--ink-mid), var(--ink-soft));
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 30px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.35s var(--ease);
+  cursor: default;
+}
+.service-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, var(--blue-dim), transparent);
+  opacity: 0;
+  transition: opacity 0.35s;
+  border-radius: inherit;
+}
+.service-card:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-6px);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.4), 0 0 0 1px rgba(59,130,246,0.15);
+}
+.service-card:hover::before { opacity: 1; }
+
+.service-icon {
+  width: 52px; height: 52px;
+  background: var(--blue-dim);
+  border: 1px solid rgba(59,130,246,0.2);
+  border-radius: var(--radius);
+  display: grid;
+  place-items: center;
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 1;
+  transition: all 0.3s;
+}
+.service-card:hover .service-icon {
+  background: var(--blue);
+  border-color: var(--blue);
+  box-shadow: 0 0 30px var(--blue-glow);
+}
+
+.service-name {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  position: relative; z-index: 1;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+.service-desc {
+  font-size: 0.85rem;
+  color: var(--gray-light);
+  line-height: 1.6;
+  position: relative; z-index: 1;
+  margin-bottom: 18px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+.service-tag {
+  font-size: 0.7rem;
+  color: var(--blue);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  position: relative; z-index: 1;
+}
+
+
+#projects { padding: 100px 0; }
+.projects-header { max-width: 560px; margin-bottom: 50px; }
+
+.projects-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 20px; }
+.project-card {
+  border-radius: var(--radius-lg);
+  background: linear-gradient(145deg, var(--ink-mid), var(--ink-soft));
+  border: 1px solid var(--border);
+  overflow: hidden;
+  position: relative;
+  transition: all 0.35s var(--ease);
+  cursor: pointer;
+}
+.project-card:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-5px);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+}
+.pc-1 { grid-column: span 7; }
+.pc-2 { grid-column: span 5; }
+.pc-3 { grid-column: span 5; }
+.pc-4 { grid-column: span 7; }
+.pc-5 { grid-column: span 6; }
+.pc-6 { grid-column: span 6; }
+.pc-7 { grid-column: span 12; }
+
+.project-thumb {
+  width: 100%;
+  height: 260px;
+  background: var(--ink);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 20px 20px 0;
+}
+.pc-1 .project-thumb, .pc-4 .project-thumb { height: 300px; }
+
+.project-laptop {
+  position: relative;
+  width: 90%;
+  max-width: 380px;
+}
+.project-laptop-screen {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16/10;
+  background: #111;
+  border-radius: 8px 8px 0 0;
+  border: 2px solid #333;
+  border-bottom: none;
+  overflow: hidden;
+}
+.project-laptop-screen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+.project-laptop-screen .placeholder-preview {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--ink-mid), var(--ink-soft));
+  color: var(--gray);
+  font-size: 0.75rem;
+  gap: 8px;
+}
+.project-laptop-screen .placeholder-preview .preview-icon {
+  font-size: 1.8rem;
+  opacity: 0.4;
+}
+.project-laptop-base {
+  width: 108%;
+  height: 10px;
+  margin-left: -4%;
+  background: linear-gradient(180deg, #3a3a3a, #2a2a2a);
+  border-radius: 0 0 6px 6px;
+  position: relative;
+}
+.project-laptop-base::before {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50px;
+  height: 4px;
+  background: #555;
+  border-radius: 4px;
+}
+.project-laptop-shadow {
+  width: 80%;
+  height: 8px;
+  margin: 4px auto 0;
+  background: radial-gradient(ellipse, rgba(0,0,0,0.3), transparent 70%);
+  border-radius: 50%;
+}
+
+.project-thumb-bg {
+  position: absolute;
+  inset: 0;
+  opacity: 0.6;
+  transition: transform 0.5s var(--ease);
+}
+.project-card:hover .project-thumb-bg { transform: scale(1.05); }
+
+.project-info { padding: 22px; }
+.project-type {
+  font-size: 0.7rem;
+  color: var(--blue);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.project-name {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+.project-desc { font-size: 0.8rem; color: var(--gray-light); line-height: 1.5; margin-bottom: 14px; word-wrap: break-word; overflow-wrap: break-word; }
+.project-results {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.result-pill {
+  background: var(--blue-dim);
+  border: 1px solid rgba(59,130,246,0.15);
+  border-radius: 99px;
+  padding: 4px 12px;
+  font-size: 0.7rem;
+  color: var(--blue-bright);
+  font-weight: 500;
+}
+
+
+#stats {
+  padding: 80px 0;
+  background: linear-gradient(135deg, rgba(59,130,246,0.06), rgba(0,212,255,0.03));
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.stats-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; }
+.big-stat {
+  padding: 40px 20px;
+  text-align: center;
+  border-right: 1px solid var(--border);
+  transition: background 0.3s;
+}
+.big-stat:last-child { border-right: none; }
+.big-stat:hover { background: var(--blue-dim); }
+.big-stat-num {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1;
+  background: linear-gradient(135deg, var(--blue-bright), var(--neon));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 10px;
+}
+.big-stat-label { font-size: 0.85rem; color: var(--gray-light); font-weight: 400; word-wrap: break-word; overflow-wrap: break-word; }
+
+
+#testimonials { padding: 100px 0; }
+.testimonials-header { text-align: center; max-width: 560px; margin: 0 auto 60px; }
+.testimonials-header .section-eyebrow { justify-content: center; }
+.testimonials-header .section-eyebrow::before { display: none; }
+
+.testimonials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.testimonial-card {
+  background: linear-gradient(145deg, var(--ink-mid), var(--ink-soft));
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 30px;
+  transition: all 0.3s var(--ease);
+}
+.testimonial-card:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-4px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+}
+.stars { display: flex; gap: 3px; margin-bottom: 18px; }
+.star { color: var(--gold); font-size: 0.9rem; }
+.testimonial-quote {
+  font-size: 0.9rem;
+  color: var(--white-80);
+  line-height: 1.7;
+  font-weight: 300;
+  margin-bottom: 24px;
+  font-style: italic;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+.testimonial-author { display: flex; align-items: center; gap: 12px; }
+.author-avatar {
+  width: 42px; height: 42px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--blue), var(--neon));
+  display: grid; place-items: center;
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--ink);
+  flex-shrink: 0;
+}
+.author-name { font-weight: 600; font-size: 0.88rem; }
+.author-role { font-size: 0.72rem; color: var(--gray-light); margin-top: 2px; }
+
+
+#why { padding: 100px 0; }
+.why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+.why-items { display: flex; flex-direction: column; gap: 24px; }
+.why-item {
+  display: flex;
+  gap: 18px;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: all 0.3s;
+}
+.why-item:hover {
+  background: var(--white-06);
+  border-color: var(--border-hover);
+  transform: translateX(6px);
+}
+.why-icon-wrap {
+  width: 44px; height: 44px;
+  background: var(--blue-dim);
+  border: 1px solid rgba(59,130,246,0.2);
+  border-radius: var(--radius-sm);
+  display: grid; place-items: center;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+  transition: all 0.3s;
+}
+.why-item:hover .why-icon-wrap {
+  background: var(--blue);
+  border-color: var(--blue);
+  box-shadow: 0 0 20px var(--blue-glow);
+}
+.why-item-title { font-family: var(--font-display); font-size: 0.95rem; font-weight: 700; margin-bottom: 6px; word-wrap: break-word; overflow-wrap: break-word; }
+.why-item-text { font-size: 0.82rem; color: var(--gray-light); line-height: 1.55; word-wrap: break-word; overflow-wrap: break-word; }
+
+.why-cta-box {
+  background: linear-gradient(145deg, var(--ink-mid), var(--ink-soft));
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 40px;
+  position: relative;
+  overflow: hidden;
+}
+.why-cta-box::before {
+  content: '';
+  position: absolute;
+  top: -80px; right: -80px;
+  width: 250px; height: 250px;
+  background: radial-gradient(circle, var(--blue-glow), transparent 70%);
+  border-radius: 50%;
+}
+.why-cta-box .section-eyebrow { margin-bottom: 12px; }
+.why-cta-title {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+.why-cta-text { font-size: 0.88rem; color: var(--gray-light); line-height: 1.6; margin-bottom: 30px; word-wrap: break-word; overflow-wrap: break-word; }
+.why-cta-actions { display: flex; flex-direction: column; gap: 12px; }
+
+
+#cta-band {
+  padding: 100px 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+#cta-band::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(59,130,246,0.08), rgba(0,212,255,0.04));
+  border-top: 1px solid rgba(59,130,246,0.15);
+  border-bottom: 1px solid rgba(59,130,246,0.15);
+}
+.cta-band-inner { position: relative; z-index: 1; }
+.cta-band-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 4.5vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  max-width: 700px;
+  margin: 0 auto 18px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+.cta-band-sub {
+  font-size: 1rem;
+  color: var(--white-80);
+  max-width: 480px;
+  margin: 0 auto 36px;
+  font-weight: 300;
+}
+.cta-group { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.btn-wa {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #25d366;
+  color: #fff;
+  border: none;
+  border-radius: 99px;
+  padding: 15px 30px;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.25s var(--ease);
+  box-shadow: 0 0 40px rgba(37,211,102,0.25);
+}
+.btn-wa:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 8px 50px rgba(37,211,102,0.35);
+}
+
+
+#contact { padding: 80px 0 60px; }
+.contact-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+.contact-info { padding: 40px; background: linear-gradient(145deg, var(--ink-mid), var(--ink-soft)); border: 1px solid var(--border); border-radius: var(--radius-xl); }
+.contact-info .section-title { font-size: 1.8rem; margin-bottom: 14px; }
+.contact-info p { font-size: 0.88rem; color: var(--gray-light); line-height: 1.65; margin-bottom: 30px; }
+
+.contact-links { display: flex; flex-direction: column; gap: 14px; }
+.contact-link {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+  background: var(--white-06);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  text-decoration: none;
+  color: var(--white-80);
+  font-size: 0.85rem;
+  transition: all 0.25s;
+}
+.contact-link:hover {
+  background: var(--blue-dim);
+  border-color: var(--border-hover);
+  color: var(--white);
+  transform: translateX(4px);
+}
+.contact-link .cl-icon {
+  width: 38px; height: 38px;
+  border-radius: var(--radius-sm);
+  display: grid; place-items: center;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+.cl-wa .cl-icon { background: rgba(37,211,102,0.12); }
+.cl-email .cl-icon { background: var(--blue-dim); }
+.cl-fb .cl-icon { background: rgba(24,119,242,0.12); }
+.contact-link-text .lbl { font-weight: 500; font-size: 0.85rem; }
+.contact-link-text .val { font-size: 0.72rem; color: var(--gray-light); margin-top: 2px; }
+
+.contact-form-box { padding: 40px; background: linear-gradient(145deg, var(--ink-mid), var(--ink-soft)); border: 1px solid var(--border); border-radius: var(--radius-xl); }
+.contact-form-box h3 { font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; margin-bottom: 24px; }
+.form-row { margin-bottom: 18px; }
+.form-row label { display: block; font-size: 0.78rem; color: var(--gray-light); margin-bottom: 8px; font-weight: 500; }
+.form-row input, .form-row textarea, .form-row select {
+  width: 100%;
+  background: var(--white-06);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 16px;
+  color: var(--white);
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  outline: none;
+  transition: border-color 0.2s, background 0.2s;
+  resize: none;
+}
+.form-row input:focus, .form-row textarea:focus, .form-row select:focus {
+  border-color: var(--blue);
+  background: rgba(59,130,246,0.05);
+}
+.form-row textarea { height: 100px; }
+.form-row select option { background: var(--ink-mid); }
+
+
+footer {
+  padding: 50px 5% 28px;
+  border-top: 1px solid var(--border);
+  background: var(--ink-soft);
+}
+.footer-inner {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 60px;
+  margin-bottom: 40px;
+}
+.footer-brand .nav-logo { margin-bottom: 14px; font-size: 1rem; }
+.footer-brand p { font-size: 0.8rem; color: var(--gray); line-height: 1.6; max-width: 300px; word-wrap: break-word; overflow-wrap: break-word; }
+.footer-col h4 { font-family: var(--font-display); font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 16px; color: var(--gray-light); }
+.footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.footer-col a { color: var(--gray); font-size: 0.82rem; text-decoration: none; transition: color 0.2s; }
+.footer-col a:hover { color: var(--white); }
+.footer-bottom { border-top: 1px solid var(--border); padding-top: 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+.footer-copy { font-size: 0.75rem; color: var(--gray); }
+.footer-social { display: flex; gap: 12px; }
+.social-btn {
+  width: 34px; height: 34px;
+  background: var(--white-06);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  display: grid; place-items: center;
+  font-size: 0.85rem;
+  text-decoration: none;
+  color: var(--gray-light);
+  transition: all 0.2s;
+}
+.social-btn:hover { background: var(--blue); border-color: var(--blue); color: var(--white); }
+
+/* ── SCROLL REVEAL ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s var(--ease), transform 0.8s var(--ease);
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── PRICING ── */
+#pricing { padding: 100px 0; }
+.pricing-header { text-align: center; max-width: 560px; margin: 0 auto 60px; }
+.pricing-header .section-eyebrow { justify-content: center; }
+.pricing-header .section-eyebrow::before { display: none; }
+.pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: stretch; }
+.price-card {
+  background: linear-gradient(145deg, var(--ink-mid), var(--ink-soft));
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 32px 28px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.35s var(--ease);
+}
+.price-card:hover { border-color: var(--border-hover); transform: translateY(-6px); box-shadow: 0 30px 60px rgba(0,0,0,0.4); }
+.price-card.featured {
+  border-color: rgba(59,130,246,0.45);
+  box-shadow: 0 0 0 1px rgba(59,130,246,0.25), 0 20px 50px rgba(59,130,246,0.12);
+}
+.price-card.featured::before {
+  content: '⭐ Le plus demandé';
+  position: absolute;
+  top: -12px; left: 50%;
+  transform: translateX(-50%);
+  background: var(--blue);
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 4px 14px;
+  border-radius: 99px;
+  white-space: nowrap;
+}
+.price-tier {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin-bottom: 10px;
+}
+.price-name { font-family: var(--font-display); font-size: 1.25rem; font-weight: 800; margin-bottom: 6px; }
+.price-amount { font-family: var(--font-display); font-size: 1.65rem; font-weight: 800; background: linear-gradient(135deg, var(--blue-bright), var(--neon)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 4px; }
+.price-note { font-size: 0.75rem; color: var(--gray-light); margin-bottom: 20px; }
+.price-features { list-style: none; display: flex; flex-direction: column; gap: 10px; margin-bottom: 28px; flex: 1; }
+.price-features li { font-size: 0.84rem; color: var(--white-80); padding-left: 22px; position: relative; line-height: 1.45; }
+.price-features li::before { content: '✓'; position: absolute; left: 0; color: var(--neon); font-weight: 700; }
+.price-cta { display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; padding: 13px 20px; border-radius: 99px; font-size: 0.88rem; font-weight: 500; text-decoration: none; transition: all 0.25s var(--ease); }
+.price-cta.primary { background: var(--blue); color: #fff; box-shadow: 0 0 30px var(--blue-glow); }
+.price-cta.primary:hover { background: var(--blue-bright); transform: translateY(-2px); }
+.price-cta.ghost { background: transparent; color: var(--white-80); border: 1px solid var(--border); }
+.price-cta.ghost:hover { background: var(--white-06); border-color: var(--border-hover); color: var(--white); }
+.price-guarantee { text-align: center; margin-top: 36px; font-size: 0.8rem; color: var(--gray-light); }
+.price-guarantee strong { color: var(--white-80); }
+
+/* ── CHATBOT ── */
+.chat-fab {
+  position: fixed;
+  bottom: 24px; right: 24px;
+  width: 56px; height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--blue), var(--neon));
+  border: none;
+  cursor: pointer;
+  display: grid; place-items: center;
+  font-size: 1.4rem;
+  box-shadow: 0 8px 32px rgba(59,130,246,0.4);
+  z-index: 200;
+  transition: transform 0.25s var(--ease), box-shadow 0.25s;
+}
+.chat-fab:hover { transform: scale(1.08); box-shadow: 0 12px 40px rgba(59,130,246,0.55); }
+.chat-fab .fab-dot {
+  position: absolute; top: 4px; right: 4px;
+  width: 12px; height: 12px;
+  background: #22c55e;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+}
+.chat-panel {
+  position: fixed;
+  bottom: 92px; right: 24px;
+  width: min(360px, calc(100vw - 32px));
+  height: 480px;
+  max-height: calc(100vh - 130px);
+  background: var(--ink-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  display: none;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.55);
+  z-index: 200;
+}
+.chat-panel.open { display: flex; }
+.chat-header {
+  padding: 16px 18px;
+  background: linear-gradient(135deg, rgba(59,130,246,0.18), rgba(0,212,255,0.08));
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.chat-avatar {
+  width: 38px; height: 38px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--blue), var(--neon));
+  display: grid; place-items: center;
+  font-size: 0.85rem; font-weight: 800;
+  color: var(--ink);
+  flex-shrink: 0;
+}
+.chat-header-info { flex: 1; min-width: 0; }
+.chat-header-name { font-family: var(--font-display); font-size: 0.9rem; font-weight: 700; }
+.chat-header-status { font-size: 0.7rem; color: #22c55e; display: flex; align-items: center; gap: 5px; }
+.chat-header-status::before { content: ''; width: 6px; height: 6px; background: #22c55e; border-radius: 50%; }
+.chat-close { background: none; border: none; color: var(--gray-light); font-size: 1.2rem; cursor: pointer; padding: 4px; line-height: 1; }
+.chat-close:hover { color: var(--white); }
+.chat-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.chat-msg {
+  max-width: 85%;
+  padding: 10px 14px;
+  border-radius: 14px;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  word-wrap: break-word;
+}
+.chat-msg.bot {
+  background: var(--white-06);
+  border: 1px solid var(--border);
+  color: var(--white-80);
+  align-self: flex-start;
+  border-bottom-left-radius: 4px;
+}
+.chat-msg.user {
+  background: var(--blue);
+  color: #fff;
+  align-self: flex-end;
+  border-bottom-right-radius: 4px;
+}
+.chat-msg.bot a { color: var(--blue-bright); }
+.chat-quick {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 0 16px 10px;
+}
+.chat-quick button {
+  background: var(--white-06);
+  border: 1px solid var(--border);
+  color: var(--white-80);
+  border-radius: 99px;
+  padding: 6px 12px;
+  font-size: 0.72rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.chat-quick button:hover { background: var(--blue-dim); border-color: var(--border-hover); color: var(--blue-bright); }
+.chat-input {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  border-top: 1px solid var(--border);
+  background: var(--ink);
+}
+.chat-input input {
+  flex: 1;
+  background: var(--white-06);
+  border: 1px solid var(--border);
+  border-radius: 99px;
+  padding: 10px 16px;
+  color: var(--white);
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  outline: none;
+}
+.chat-input input:focus { border-color: var(--blue); }
+.chat-input button {
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  background: var(--blue);
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  font-size: 0.95rem;
+  flex-shrink: 0;
+}
+.chat-input button:hover { background: var(--blue-bright); }
+.chat-typing { display: flex; gap: 4px; padding: 12px 14px; align-self: flex-start; }
+.chat-typing span {
+  width: 6px; height: 6px;
+  background: var(--gray);
+  border-radius: 50%;
+  animation: typingBounce 1.2s infinite;
+}
+.chat-typing span:nth-child(2) { animation-delay: 0.15s; }
+.chat-typing span:nth-child(3) { animation-delay: 0.3s; }
+@keyframes typingBounce { 0%,60%,100%{transform:translateY(0);opacity:0.5} 30%{transform:translateY(-5px);opacity:1} }
+
+@media (max-width: 900px) {
+  .pricing-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+  .chat-panel { height: 420px; }
+}
+@media (max-width: 600px) {
+  .chat-fab { bottom: 16px; right: 16px; }
+  .chat-panel { right: 16px; bottom: 84px; }
+}
+
+/* ── FAQ ── */
+#faq { padding: 100px 0; }
+.faq-header { text-align: center; max-width: 560px; margin: 0 auto 60px; }
+.faq-header .section-eyebrow { justify-content: center; }
+.faq-header .section-eyebrow::before { display: none; }
+.faq-list { max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+.faq-item {
+  background: linear-gradient(145deg, var(--ink-mid), var(--ink-soft));
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: all 0.3s var(--ease);
+}
+.faq-item:hover { border-color: var(--border-hover); }
+.faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--white);
+  text-align: left;
+  transition: color 0.2s;
+}
+.faq-question:hover { color: var(--blue-bright); }
+.faq-arrow {
+  font-size: 1.2rem;
+  transition: transform 0.3s var(--ease);
+  flex-shrink: 0;
+  margin-left: 16px;
+}
+.faq-item.open .faq-arrow { transform: rotate(45deg); }
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s var(--ease), padding 0.4s var(--ease);
+}
+.faq-item.open .faq-answer { max-height: 300px; }
+.faq-answer-inner {
+  padding: 0 24px 20px;
+  font-size: 0.88rem;
+  color: var(--gray-light);
+  line-height: 1.7;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+
+@media (max-width: 900px) {
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+  .hero-inner { grid-template-columns: 1fr; gap: 50px; }
+  .hero-visual { order: -1; }
+  .hero-card { width: 100%; max-width: 340px; }
+  .about-grid, .why-grid, .contact-inner { grid-template-columns: 1fr; gap: 40px; }
+  .footer-inner { grid-template-columns: 1fr; gap: 36px; }
+  .stats-row { grid-template-columns: repeat(2, 1fr); }
+  .big-stat:nth-child(2) { border-right: none; }
+  .big-stat { border-bottom: 1px solid var(--border); border-right: 1px solid var(--border); }
+  .big-stat:nth-child(3), .big-stat:nth-child(4) { border-bottom: none; }
+  .pc-1, .pc-2, .pc-3, .pc-4, .pc-5, .pc-6, .pc-7 { grid-column: span 12; }
+  .hero-title { font-size: clamp(1.8rem, 7vw, 2.5rem); }
+  .cta-band-title { font-size: clamp(1.6rem, 6vw, 2.2rem); }
+  .section-title { font-size: clamp(1.6rem, 5vw, 2.2rem); }
+  .floating-badge { font-size: 0.65rem; padding: 8px 12px; }
+  .floating-badge.badge-tl { left: 0; top: -14px; }
+  .floating-badge.badge-br { right: 0; }
+  .service-card { padding: 24px; }
+  .project-info { padding: 16px; }
+  .testimonial-card { padding: 24px; }
+  .why-cta-box { padding: 28px; }
+  .faq-question { font-size: 0.88rem; padding: 16px 20px; }
+  .faq-answer-inner { padding: 0 20px 16px; font-size: 0.82rem; }
+}
+
+@media (max-width: 600px) {
+  nav { padding: 15px 4%; }
+  .container { padding: 0 4%; }
+  #hero { padding-top: 80px; }
+  .hero-actions { flex-direction: column; }
+  .hero-actions a, .hero-actions button { width: 100%; justify-content: center; }
+  .services-grid { grid-template-columns: 1fr; }
+  .stats-row { grid-template-columns: 1fr 1fr; }
+  .floating-badge.badge-tl { left: 0; font-size: 0.6rem; }
+  .floating-badge.badge-br { right: 0; font-size: 0.6rem; }
+  .testimonials-grid { grid-template-columns: 1fr; }
+  .why-item { flex-direction: column; gap: 12px; padding: 20px; }
+  .contact-info, .contact-form-box { padding: 24px; }
+  .big-stat { padding: 24px 16px; }
+  .big-stat-num { font-size: 2.2rem; }
+  .big-stat-label { font-size: 0.75rem; }
+  .hero-sub { font-size: 0.95rem; max-width: 100%; }
+  .about-text { font-size: 0.9rem; }
+  .cta-band-sub { font-size: 0.9rem; max-width: 100%; }
+  .footer-copy { font-size: 0.7rem; text-align: center; }
+  .footer-bottom { justify-content: center; }
+}
+
+
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 64px; left: 0; right: 0;
+  background: rgba(5,5,8,0.98);
+  backdrop-filter: blur(24px);
+  border-bottom: 1px solid var(--border);
+  padding: 24px 5%;
+  z-index: 99;
+  flex-direction: column;
+  gap: 20px;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a { color: var(--white-80); text-decoration: none; font-size: 1rem; padding: 8px 0; border-bottom: 1px solid var(--border); }
+
+
+:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+.faq-question:focus-visible { outline-offset: -2px; }
+.btn-primary:focus-visible, .btn-secondary:focus-visible, .btn-wa:focus-visible, .nav-cta:focus-visible {
+  outline: 2px solid var(--neon);
+  outline-offset: 2px;
+}
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .marquee-track { animation: none; }
+  .reveal { opacity: 1; transform: none; }
+  .hero-badge, .hero-title, .hero-sub, .hero-actions, .hero-visual { opacity: 1; transform: none; }
+  .floating-badge { animation: none; }
+}
+</style>
+</head>
+<body>
+
+<div class="grid-bg"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- NAV -->
+<nav role="navigation" aria-label="Navigation principale">
+  <a href="#hero" class="nav-logo">
+    <span class="logo-mark">S</span>
+    SOG Digital Studio
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">À propos</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#pricing">Tarifs</a></li>
+    <li><a href="#projects">Projets</a></li>
+    <li><a href="blog/index.html">Guides</a></li>
+    <li><a href="#testimonials">Avis</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="https://wa.me/2290148411414" target="_blank" class="nav-cta" aria-label="Démarrer un projet sur WhatsApp">
+    <span>💬</span> Démarrer un projet
+  </a>
+  <button class="theme-toggle" id="themeToggle" aria-label="Basculer thème clair/sombre">
+    <span class="icon-moon">🌙</span>
+    <span class="icon-sun">☀️</span>
+  </button>
+  <div class="hamburger" id="hamburger" aria-label="Menu" role="button" tabindex="0">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMobile()">À propos</a>
+  <a href="#services" onclick="closeMobile()">Services</a>
+  <a href="#pricing" onclick="closeMobile()">Tarifs</a>
+  <a href="#projects" onclick="closeMobile()">Projets</a>
+  <a href="blog/index.html" onclick="closeMobile()">Guides</a>
+  <a href="#testimonials" onclick="closeMobile()">Avis clients</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+  <a href="https://wa.me/2290148411414" target="_blank" style="color:#25d366;border:none">💬 WhatsApp</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-orb hero-orb-1"></div>
+  <div class="hero-orb hero-orb-2"></div>
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Disponible pour de nouveaux projets
+        </div>
+        <h1 class="hero-title">
+          Nous <span class="accent">transformons</span><br>
+          votre business<br>en marque digitale
+        </h1>
+        <p class="hero-sub">
+          SOG Digital Studio crée des expériences digitales premium — sites web, e-commerce, branding et automatisations IA — pour entreprises qui veulent dominer leur marché.
+        </p>
+        <div class="hero-actions">
+          <a href="https://wa.me/2290148411414" target="_blank" class="btn-primary">
+            <span>💬</span> Discutons de votre projet
+          </a>
+          <a href="#projects" class="btn-secondary">
+            Voir nos réalisations →
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="floating-badge badge-tl">
+          <span class="badge-icon">⚡</span> Livraison en 3 à 7 jours
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-header">
+            <div class="hero-avatar">AS</div>
+            <div>
+              <div class="hero-card-name">Alexandre SOGNON</div>
+              <div class="hero-card-title">Fondateur — SOG Digital Studio</div>
+            </div>
+          </div>
+          <div class="hero-card-body">
+            <div class="metric-row">
+              <div class="metric">
+                <div class="metric-val">30+</div>
+                <div class="metric-lbl">Projets</div>
+              </div>
+              <div class="metric">
+                <div class="metric-val">98%</div>
+                <div class="metric-lbl">Satisfaction</div>
+              </div>
+              <div class="metric">
+                <div class="metric-val">3-7j</div>
+                <div class="metric-lbl">Livraison</div>
+              </div>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-bar-row">
+                <span style="width:80px">Web Design</span>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-width="96%"></div></div>
+                <span>96%</span>
+              </div>
+              <div class="skill-bar-row">
+                <span style="width:80px">E-commerce</span>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-width="92%"></div></div>
+                <span>92%</span>
+              </div>
+              <div class="skill-bar-row">
+                <span style="width:80px">Branding</span>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-width="89%"></div></div>
+                <span>89%</span>
+              </div>
+              <div class="skill-bar-row">
+                <span style="width:80px">IA & Auto.</span>
+                <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85%"></div></div>
+                <span>85%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="floating-badge badge-br">
+          <span class="badge-icon">🚀</span> Livraison rapide garantie
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-section">
+  <div class="marquee-track" id="marqueeTrack">
+    <span class="marquee-item"><span class="marquee-dot"></span>Sites Web Premium</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Boutiques E-commerce</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Branding Moderne</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Automatisations IA</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>UI/UX Design</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Plateformes Digitales</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Portfolios Professionnels</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Accompagnement Digital</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Sites Web Premium</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Boutiques E-commerce</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Branding Moderne</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Automatisations IA</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>UI/UX Design</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Plateformes Digitales</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Portfolios Professionnels</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Accompagnement Digital</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="reveal">
+        <div class="section-eyebrow">Notre histoire</div>
+        <h2 class="section-title">Digital studio <span class="hl">nouvelle génération</span></h2>
+        <p class="about-text">
+          Alexandre SOGNON a fondé SOG Digital Studio avec une vision claire : rendre accessible aux entreprises locales le niveau de qualité digitale réservé aux grandes marques internationales.
+        </p>
+        <p class="about-text">
+          Chaque projet est conçu avec précision, créativité et une obsession pour les résultats. Nous ne livrons pas des sites — nous construisons des outils de croissance.
+        </p>
+        <div class="about-chips">
+          <span class="chip">🎨 Design premium</span>
+          <span class="chip">⚡ Livraison rapide</span>
+          <span class="chip">📱 Mobile-first</span>
+          <span class="chip">🤖 IA intégrée</span>
+          <span class="chip">📈 Orienté résultats</span>
+          <span class="chip">🛡️ Support inclus</span>
+        </div>
+      </div>
+      <div class="about-visual reveal">
+        <div class="about-image-frame">
+          <div class="about-stats">
+            <div class="stat-card">
+              <div class="stat-num">30<span class="stat-unit">+</span></div>
+              <div class="stat-desc">Projets réalisés</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">98<span class="stat-unit">%</span></div>
+              <div class="stat-desc">Clients satisfaits</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">3-7<span class="stat-unit">j</span></div>
+              <div class="stat-desc">Délai moyen livraison</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">50<span class="stat-unit">%</span></div>
+              <div class="stat-desc">Acompte au démarrage</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="services-header reveal">
+      <div class="section-eyebrow">Ce que nous faisons</div>
+      <h2 class="section-title">Services <span class="hl">premium</span></h2>
+      <p style="color:var(--gray-light);font-size:0.92rem;line-height:1.65">Des solutions digitales sur mesure pour booster votre visibilité, vos ventes et votre crédibilité.</p>
+    </div>
+    <div class="services-grid">
+
+      <div class="service-card reveal">
+        <div class="service-icon">🌐</div>
+        <div class="service-name">Création de Sites Web</div>
+        <div class="service-desc">Sites vitrines, corporate et institutionnels avec un design moderne, rapide et optimisé pour convertir vos visiteurs en clients.</div>
+        <div class="service-tag">→ Résultat : +200% de crédibilité</div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">🛒</div>
+        <div class="service-name">Boutiques E-commerce</div>
+        <div class="service-desc">Boutiques en ligne performantes avec système de paiement, gestion des stocks et expérience d'achat premium pour maximiser vos ventes.</div>
+        <div class="service-tag">→ Résultat : Ventes 24h/24</div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">🏷️</div>
+        <div class="service-name">Branding & Identité</div>
+        <div class="service-desc">Logo, charte graphique, identité visuelle complète. Créez une image de marque forte et mémorable qui inspire confiance.</div>
+        <div class="service-tag">→ Résultat : Image professionnelle</div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">🤖</div>
+        <div class="service-name">Automatisations IA</div>
+        <div class="service-desc">Chatbots intelligents, réponses automatiques WhatsApp, qualification des leads et processus métier automatisés pour gagner du temps.</div>
+        <div class="service-tag">→ Résultat : -70% tâches manuelles</div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">📱</div>
+        <div class="service-name">Applications Mobile Flutter</div>
+        <div class="service-desc">Applications mobiles multi-plateformes (iOS & Android) avec Flutter. Performance native, design sur mesure, déploiement rapide.</div>
+        <div class="service-tag">→ Résultat : 1 app, 2 plateformes</div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">⚛️</div>
+        <div class="service-name">Applications React Native</div>
+        <div class="service-desc">Applications mobiles performantes avec React Native/Expo. Code unique, expérience native, intégrations avancées.</div>
+        <div class="service-tag">→ Résultat : Livraison rapide</div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">🤖</div>
+        <div class="service-name">Applications Android Natif</div>
+        <div class="service-desc">Applications Android avec Kotlin et Jetpack Compose. Performance optimale, architecture clean, design Material 3.</div>
+        <div class="service-tag">→ Résultat : Performance maximale</div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">💻</div>
+        <div class="service-name">Plateformes SaaS & EdTech</div>
+        <div class="service-desc">Applications web SaaS avec Next.js, Supabase, Stripe. Dashboards temps réel, paiements intégrés, multi-utilisateurs.</div>
+        <div class="service-tag">→ Résultat : Scalabilité totale</div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">🖥️</div>
+        <div class="service-name">UI/UX Design</div>
+        <div class="service-desc">Interfaces utilisateur modernes et intuitives qui offrent une expérience exceptionnelle et fidélisent vos utilisateurs.</div>
+        <div class="service-tag">→ Résultat : +85% rétention</div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">💼</div>
+        <div class="service-name">Portfolios & CV Premium</div>
+        <div class="service-desc">Portfolios professionnels qui mettent en valeur vos réalisations et font la différence face à la concurrence.</div>
+        <div class="service-tag">→ Résultat : Plus d'opportunités</div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">🏢</div>
+        <div class="service-name">Plateformes Digitales</div>
+        <div class="service-desc">Applications web métiers, plateformes de réservation, marketplaces et systèmes de gestion sur mesure.</div>
+        <div class="service-tag">→ Résultat : Digitalisation complète</div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">🧭</div>
+        <div class="service-name">Accompagnement Digital</div>
+        <div class="service-desc">Consulting stratégique, audit de présence digitale et feuille de route personnalisée pour accélérer votre croissance.</div>
+        <div class="service-tag">→ Résultat : Stratégie claire</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TECH STACK -->
+<section id="tech" style="padding:80px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:var(--ink-soft)">
+  <div class="container">
+    <div style="text-align:center;max-width:560px;margin:0 auto 50px" class="reveal">
+      <div class="section-eyebrow" style="justify-content:center">Notre stack</div>
+      <h2 class="section-title">Technologies <span class="hl">maîtrisées</span></h2>
+      <p style="color:var(--gray-light);font-size:0.92rem;line-height:1.65">Une expertise complète pour construire des produits robustes et scalables.</p>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center" class="reveal">
+      <span class="chip">Flutter</span>
+      <span class="chip">Dart</span>
+      <span class="chip">React Native</span>
+      <span class="chip">Kotlin</span>
+      <span class="chip">Jetpack Compose</span>
+      <span class="chip">Next.js</span>
+      <span class="chip">TypeScript</span>
+      <span class="chip">Firebase</span>
+      <span class="chip">Supabase</span>
+      <span class="chip">PostgreSQL</span>
+      <span class="chip">NestJS</span>
+      <span class="chip">Node.js</span>
+      <span class="chip">Stripe</span>
+      <span class="chip">Socket.IO</span>
+      <span class="chip">Tailwind CSS</span>
+      <span class="chip">Git</span>
+      <span class="chip">Figma</span>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="container">
+    <div class="pricing-header reveal">
+      <div class="section-eyebrow">Tarifs transparents</div>
+      <h2 class="section-title">Des offres <span class="hl">claires</span></h2>
+      <p style="color:var(--gray-light);font-size:0.92rem;line-height:1.65">Trois formules pour chaque étape de votre croissance. Devis gratuit en 24h, acompte 50 % à la signature.</p>
+    </div>
+    <div class="pricing-grid">
+
+      <div class="price-card reveal">
+        <div class="price-tier">Formule 1</div>
+        <div class="price-name">Vitrine Pro</div>
+        <div class="price-amount">250 000 – 350 000</div>
+        <div class="price-note">FCFA · livré en 3 à 7 jours</div>
+        <ul class="price-features">
+          <li>Site vitrine 5 à 8 pages sur mesure</li>
+          <li>Design mobile-first optimisé 4G</li>
+          <li>SEO local de base (Cotonou / Bénin)</li>
+          <li>Formulaire + bouton WhatsApp intégrés</li>
+          <li>Hébergement & nom de domaine conseillés</li>
+          <li>2 révisions incluses · formation 1h</li>
+        </ul>
+        <a href="https://wa.me/2290148411414?text=Bonjour%20Alexandre%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20la%20formule%20Vitrine%20Pro" target="_blank" class="price-cta ghost">Choisir Vitrine Pro →</a>
+      </div>
+
+      <div class="price-card featured reveal">
+        <div class="price-tier">Formule 2</div>
+        <div class="price-name">E-commerce</div>
+        <div class="price-amount">600 000 – 900 000</div>
+        <div class="price-note">FCFA · livré en 2 à 4 semaines</div>
+        <ul class="price-features">
+          <li>Tout le pack Vitrine Pro inclus</li>
+          <li>Boutique en ligne + panier intégré</li>
+          <li>Paiement Mobile Money (MTN / Moov)</li>
+          <li>Gestion stocks, commandes & clients</li>
+          <li>Tableau de bord vendeur</li>
+          <li>SEO + analytics · 3 mois support</li>
+        </ul>
+        <a href="https://wa.me/2290148411414?text=Bonjour%20Alexandre%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20la%20formule%20E-commerce" target="_blank" class="price-cta primary">Choisir E-commerce →</a>
+      </div>
+
+      <div class="price-card reveal">
+        <div class="price-tier">Formule 3</div>
+        <div class="price-name">Sur-mesure & Apps</div>
+        <div class="price-amount">Dès 1 000 000</div>
+        <div class="price-note">FCFA · délais sur devis</div>
+        <ul class="price-features">
+          <li>Apps mobiles Flutter / React Native / Kotlin</li>
+          <li>Plateformes SaaS & dashboards temps réel</li>
+          <li>Automatisations IA & chatbots WhatsApp</li>
+          <li>Intégrations API, paiement, CRM</li>
+          <li>Cahier des charges + architecture complète</li>
+          <li>Maintenance & évolution sur contrat</li>
+        </ul>
+        <a href="https://wa.me/2290148411414?text=Bonjour%20Alexandre%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20une%20solution%20sur-mesure" target="_blank" class="price-cta ghost">Demander un devis →</a>
+      </div>
+
+    </div>
+    <p class="price-guarantee reveal">💡 <strong>Acompte 50 %</strong> au démarrage · solde à la livraison · Mobile Money, virement ou paiement en plusieurs fois acceptés.</p>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <div class="projects-header reveal">
+      <div class="section-eyebrow">Nos réalisations</div>
+      <h2 class="section-title">Projets qui <span class="hl">parlent</span></h2>
+      <p style="color:var(--gray-light);font-size:0.92rem;max-width:480px;line-height:1.65">Voici quelques-uns de nos projets réels, live en production.</p>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card pc-1 reveal">
+        <div class="project-thumb" style="background:linear-gradient(135deg,#1a0a2e,#2d1b4e)">
+          <div class="project-laptop">
+            <div class="project-laptop-screen">
+              <img src="aichastore.png" alt="Boutique Aïcha — Mode féminine" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+              <div class="placeholder-preview" style="display:none">
+                <span class="preview-icon">👗</span>
+                <span>Ajoutez aichastore.png</span>
+              </div>
+            </div>
+            <div class="project-laptop-base"></div>
+            <div class="project-laptop-shadow"></div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-type">👗 E-commerce Mode</div>
+          <div class="project-name">Boutique Aïcha — Mode féminine</div>
+          <div class="project-desc">Boutique de mode féminine avec catalogue, commande via WhatsApp, témoignages et livraison Cotonou.</div>
+          <div class="project-results">
+            <a href="https://aichastore.netlify.app" target="_blank" class="result-pill" style="text-decoration:none">Voir le site →</a>
+            <a href="case-study-aicha.md" class="result-pill" style="text-decoration:none">Étude de cas →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card pc-2 reveal">
+        <div class="project-thumb" style="background:linear-gradient(135deg,#0A4D9B,#062a52)">
+          <div class="project-laptop">
+            <div class="project-laptop-screen">
+              <img src="sogmarket.png" alt="SOG Market — Supermarché premium" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+              <div class="placeholder-preview" style="display:none">
+                <span class="preview-icon">🛍️</span>
+                <span>Ajoutez sogmarket.png</span>
+              </div>
+            </div>
+            <div class="project-laptop-base"></div>
+            <div class="project-laptop-shadow"></div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-type">🛒 Supermarché en ligne</div>
+          <div class="project-name">SOG Market — Supermarché premium</div>
+          <div class="project-desc">SPA e-commerce multi-rayons : électroménager, mode, luxe. Panier intégré, accès sécurisé par code PIN.</div>
+          <div class="project-results">
+            <a href="https://sogmarket.netlify.app" target="_blank" class="result-pill" style="text-decoration:none">Voir le site →</a>
+            <a href="case-study-sogmarket.md" class="result-pill" style="text-decoration:none">Étude de cas →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card pc-3 reveal">
+        <div class="project-thumb" style="background:linear-gradient(135deg,#0f172a,#1e293b)">
+          <div class="project-laptop">
+            <div class="project-laptop-screen">
+              <img src="Dashboard.png" alt="Dashboard Seller — Back-office boutique" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+              <div class="placeholder-preview" style="display:none">
+                <span class="preview-icon">📊</span>
+                <span>Ajoutez Dashboard.png</span>
+              </div>
+            </div>
+            <div class="project-laptop-base"></div>
+            <div class="project-laptop-shadow"></div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-type">⚙️ Back-office</div>
+          <div class="project-name">Dashboard Seller — Tableau de bord</div>
+          <div class="project-desc">Interface d'administration complète : stats, gestion commandes, produits et clients avec alertes stock.</div>
+          <div class="project-results">
+            <a href="https://dasgboard-seller.netlify.app" target="_blank" class="result-pill" style="text-decoration:none">Voir le site →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card pc-4 reveal">
+        <div class="project-thumb" style="background:linear-gradient(135deg,#0a1628,#0d2847)">
+          <div class="project-laptop">
+            <div class="project-laptop-screen">
+              <img src="pulseX9.png" alt="Pulse X9 — Montre connectée" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+              <div class="placeholder-preview" style="display:none">
+                <span class="preview-icon">⌚</span>
+                <span>Ajoutez pulseX9.png</span>
+              </div>
+            </div>
+            <div class="project-laptop-base"></div>
+            <div class="project-laptop-shadow"></div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-type">⌚ Landing Produit</div>
+          <div class="project-name">Pulse X9 — Montre connectée</div>
+          <div class="project-desc">Landing page produit avec panier, checkout multi-étapes, simulation Mobile Money et paiement carte bancaire.</div>
+          <div class="project-results">
+            <a href="https://pulsex9.netlify.app" target="_blank" class="result-pill" style="text-decoration:none">Voir le site →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card pc-5 reveal">
+        <div class="project-thumb" style="background:linear-gradient(135deg,#0d4a2e,#1a6b3c)">
+          <div class="project-laptop">
+            <div class="project-laptop-screen">
+              <div class="placeholder-preview" style="display:flex">
+                <span class="preview-icon">🌍</span>
+                <span>Bientôt disponible</span>
+              </div>
+            </div>
+            <div class="project-laptop-base"></div>
+            <div class="project-laptop-shadow"></div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-type">🌍 Application Flutter</div>
+          <div class="project-name">ALIAFRICA — E-commerce africain</div>
+          <div class="project-desc">Plateforme B2B, B2C et C2C multidevises. L'ALIBABA africain — commerce international simplifié pour 16 pays CEDEAO.</div>
+          <div class="project-results">
+            <span class="result-pill">Bientôt disponible</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card pc-6 reveal">
+        <div class="project-thumb" style="background:linear-gradient(135deg,#1a0a2e,#2d1b4e)">
+          <div class="project-laptop">
+            <div class="project-laptop-screen">
+              <div class="placeholder-preview" style="display:flex">
+                <span class="preview-icon">💰</span>
+                <span>Bientôt disponible</span>
+              </div>
+            </div>
+            <div class="project-laptop-base"></div>
+            <div class="project-laptop-shadow"></div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-type">💰 Super-app Financière</div>
+          <div class="project-name">ADUNA — Finance tout-en-un</div>
+          <div class="project-desc">Super-app financière pour l'Afrique : Mobile Money, tontines, crédit, épargne, marketplace et cashback. Monorepo React Native + NestJS.</div>
+          <div class="project-results">
+            <span class="result-pill">En développement</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card pc-7 reveal">
+        <div class="project-thumb" style="background:linear-gradient(135deg,#0A4D9B,#062a52)">
+          <div class="project-laptop">
+            <div class="project-laptop-screen">
+              <div class="placeholder-preview" style="display:flex">
+                <span class="preview-icon">📱</span>
+                <span>Bientôt disponible</span>
+              </div>
+            </div>
+            <div class="project-laptop-base"></div>
+            <div class="project-laptop-shadow"></div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-type">📱 Application Flutter</div>
+          <div class="project-name">Bénin Market — Marketplace locale</div>
+          <div class="project-desc">Marketplace locale du Bénin : annonces, catégories, chat vendeur-acheteur, paiement FedaPay, KYC et abonnements.</div>
+          <div class="project-results">
+            <span class="result-pill">Bientôt disponible</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section id="stats">
+  <div class="container">
+    <div class="stats-row reveal">
+      <div class="big-stat">
+        <div class="big-stat-num" data-count="30">0+</div>
+        <div class="big-stat-label">Projets livrés avec succès</div>
+      </div>
+      <div class="big-stat">
+        <div class="big-stat-num">98%</div>
+        <div class="big-stat-label">Taux de satisfaction client</div>
+      </div>
+      <div class="big-stat">
+        <div class="big-stat-num">3 à 7j</div>
+        <div class="big-stat-label">Délai moyen de livraison</div>
+      </div>
+      <div class="big-stat">
+        <div class="big-stat-num">100%</div>
+        <div class="big-stat-label">Mobile-first & orienté conversion</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="container">
+    <div class="testimonials-header reveal">
+      <div class="section-eyebrow">Ils nous font confiance</div>
+      <h2 class="section-title">Ce que disent nos <span class="hl">clients</span></h2>
+    </div>
+    <div class="testimonials-grid">
+
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-quote">"RestoManager a transformé la gestion de mon restaurant. Le tableau de bord, le QR Menu et la gestion RH tout est sur un seul outil. Un gain de temps incroyable."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">AG</div>
+          <div>
+            <div class="author-name">Amègan G.</div>
+            <div class="author-role">Gérant Restaurant, Cotonou</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-quote">"Notre boutique SOG TRADER en ligne génère des ventes 24h/24. Le design est professionnel et les clients nous font confiance. Alexandre a compris exactement notre marché."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">SO</div>
+          <div>
+            <div class="author-name">SOG Owner</div>
+            <div class="author-role">Fondateur — SOG TRADER, Cotonou</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-quote">"L'admin panel pour gérer notre catalogue est exactement ce qu'il nous fallait. Simple, rapide, efficace. Les produits sont publiés en temps réel sur le site."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">AT</div>
+          <div>
+            <div class="author-name">Admin TRADER</div>
+            <div class="author-role">Équipe SOG TRADER, Cotonou</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-quote">"Alexandre est un vrai professionnel. Réactif, créatif et orienté résultats. Je recommande SOG Digital Studio pour tout projet digital sérieux."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">KC</div>
+          <div>
+            <div class="author-name">Kpatcha C.</div>
+            <div class="author-role">Entrepreneur, Lomé</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-quote">"Mon portfolio professionnel m'a ouvert des portes que je n'aurais jamais imaginé. Un travail d'une qualité rare, livré en temps record."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">FA</div>
+          <div>
+            <div class="author-name">Fatou A.</div>
+            <div class="author-role">Photographe Professionnelle, Accra</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-quote">"Le meilleur investissement pour notre activité. Les clients nous disent que notre site est le plus professionnel qu'ils aient vu. Merci Alexandre !"</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">YT</div>
+          <div>
+            <div class="author-name">Yasmine T.</div>
+            <div class="author-role">Fondatrice — Glam Studio, Lagos</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why">
+  <div class="container">
+    <div class="why-grid">
+      <div class="why-items reveal">
+        <div class="section-eyebrow">Pourquoi nous choisir</div>
+        <h2 class="section-title" style="margin-bottom:32px">Ce qui nous rend <span class="hl">différents</span></h2>
+
+        <div class="why-item">
+          <div class="why-icon-wrap">🎯</div>
+          <div>
+            <div class="why-item-title">Orienté résultats, pas juste beau</div>
+            <div class="why-item-text">Chaque décision de design est guidée par un objectif business : plus de ventes, plus de contacts, plus de crédibilité.</div>
+          </div>
+        </div>
+
+        <div class="why-item">
+          <div class="why-icon-wrap">⚡</div>
+          <div>
+            <div class="why-item-title">Livraison ultra rapide</div>
+            <div class="why-item-text">Délai moyen de 3 à 7 jours selon la complexité. Nous respectons les délais, toujours. Votre temps a de la valeur.</div>
+          </div>
+        </div>
+
+        <div class="why-item">
+          <div class="why-icon-wrap">📱</div>
+          <div>
+            <div class="why-item-title">Mobile-first Africa</div>
+            <div class="why-item-text">Sites optimisés pour mobiles, connexions 3G/4G africaines, performance maximale même en basse bande passante.</div>
+          </div>
+        </div>
+
+        <div class="why-item">
+          <div class="why-icon-wrap">🤝</div>
+          <div>
+            <div class="why-item-title">Accompagnement post-livraison</div>
+            <div class="why-item-text">Support inclus après livraison. Nous ne disparaissons pas. Nous sommes là pour vous aider à grandir.</div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="why-cta-box reveal">
+        <div class="section-eyebrow">Prêt à commencer ?</div>
+        <div class="why-cta-title">Votre projet mérite le meilleur</div>
+        <p class="why-cta-text">Obtenez un devis gratuit en 24h. Consultation sans engagement. Nous vous conseillons honnêtement sur la meilleure solution pour votre business.</p>
+        <div class="why-cta-actions">
+          <a href="https://wa.me/2290148411414" target="_blank" class="btn-wa">
+            <span>💬</span> Démarrer sur WhatsApp
+          </a>
+          <a href="mailto:alexandresognon69@gmail.com" class="btn-secondary" style="justify-content:center">
+            <span>✉️</span> Envoyer un email
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section id="cta-band">
+  <div class="container cta-band-inner reveal">
+    <h2 class="cta-band-title">
+      Passez au niveau supérieur.<br>
+      <span style="background:linear-gradient(135deg,var(--blue-bright),var(--neon));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">Votre digital, transformé.</span>
+    </h2>
+    <p class="cta-band-sub">Rejoignez 30+ entrepreneurs qui ont déjà boosté leur business avec SOG Digital Studio.</p>
+      <div class="cta-group">
+      <a href="https://wa.me/2290148411414" target="_blank" class="btn-wa">
+        💬 Discutez avec Alexandre maintenant
+      </a>
+      <a href="#services" class="btn-secondary">Explorer nos services →</a>
+      <a href="checklist.html" class="btn-secondary">Checklist gratuite →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="faq-header reveal">
+      <div class="section-eyebrow">Questions fréquentes</div>
+      <h2 class="section-title">Vous avez des <span class="hl">questions</span> ?</h2>
+    </div>
+    <div class="faq-list">
+
+      <div class="faq-item reveal">
+        <button class="faq-question" aria-expanded="false">
+          Quels sont vos délais de livraison ?
+          <span class="faq-arrow">+</span>
+        </button>
+        <div class="faq-answer" role="region">
+          <div class="faq-answer-inner">Délai moyen de 3 à 7 jours selon la complexité du projet. Un site vitrine simple peut être livré en 3 jours. Une boutique e-commerce ou une plateforme prend entre 5 et 7 jours. Nous respectons toujours les délais convenus.</div>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-question" aria-expanded="false">
+          Combien coûtent vos services ?
+          <span class="faq-arrow">+</span>
+        </button>
+        <div class="faq-answer" role="region">
+          <div class="faq-answer-inner">Nos tarifs dépendent de la nature et de la complexité du projet. Contactez-nous pour un devis gratuit et personnalisé en moins de 24h. Nous avons des solutions pour tous les budgets, du startup au grand compte.</div>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-question" aria-expanded="false">
+          Quels modes de paiement acceptez-vous ?
+          <span class="faq-arrow">+</span>
+        </button>
+        <div class="faq-answer" role="region">
+          <div class="faq-answer-inner">Nous acceptons Mobile Money (Moov, MTN), virement bancaire, et paiement en plusieurs fois pour les projets importants. Un acompte de 50% est demandé au démarrage, le solde à la livraison.</div>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-question" aria-expanded="false">
+          Proposez-vous un support après livraison ?
+          <span class="faq-arrow">+</span>
+        </button>
+        <div class="faq-answer" role="region">
+          <div class="faq-answer-inner">Oui, un support gratuit est inclus après chaque livraison pour les modifications mineires. Nous proposons aussi des contrats de maintenance pour les mises à jour régulières, la sécurité et l'évolution de votre site.</div>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-question" aria-expanded="false">
+          Travaillez-vous avec des clients hors du Bénin ?
+          <span class="faq-arrow">+</span>
+        </button>
+        <div class="faq-answer" role="region">
+          <div class="faq-answer-inner">Absolument ! Nous travaillons avec des clients dans tout le Golfe de Guinée : Togo, Ghana, Nigeria, Sénégal, Côte d'Ivoire. Toutes nos interactions se font à distance via WhatsApp, email et visioconférence.</div>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-question" aria-expanded="false">
+          Comment se passe le processus de création ?
+          <span class="faq-arrow">+</span>
+        </button>
+        <div class="faq-answer" role="region">
+          <div class="faq-answer-inner">1) Consultation gratuite pour comprendre vos besoins. 2) Devis et proposition. 3) Design et validation. 4) Développement. 5) Révisions. 6) Livraison et formation. Vous êtes impliqué à chaque étape pour garantir le résultat attendu.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-inner">
+      <div class="contact-info reveal">
+        <div class="section-eyebrow">Nous contacter</div>
+        <h2 class="section-title">Votre projet commence <span class="hl">ici</span></h2>
+        <p>Une idée, un projet ou une question ? Nous sommes disponibles rapidement sur WhatsApp. Réponse garantie en moins de 2h.</p>
+        <div class="contact-links">
+          <a href="https://wa.me/2290148411414" target="_blank" class="contact-link cl-wa" aria-label="Contactez-nous sur WhatsApp">
+            <div class="cl-icon" aria-hidden="true">💬</div>
+            <div class="contact-link-text">
+              <div class="lbl">WhatsApp (préféré)</div>
+              <div class="val">wa.me/2290148411414</div>
+            </div>
+          </a>
+          <a href="mailto:alexandresognon69@gmail.com" class="contact-link cl-email" aria-label="Envoyez-nous un email">
+            <div class="cl-icon" aria-hidden="true">✉️</div>
+            <div class="contact-link-text">
+              <div class="lbl">Email professionnel</div>
+              <div class="val">alexandresognon69@gmail.com</div>
+            </div>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=61573477854205" target="_blank" class="contact-link cl-fb" aria-label="Suivez-nous sur Facebook">
+            <div class="cl-icon" aria-hidden="true">📘</div>
+            <div class="contact-link-text">
+              <div class="lbl">Page Facebook</div>
+              <div class="val">SOG Digital Studio</div>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-form-box reveal">
+        <h3>Décrivez votre projet</h3>
+        <form id="contactForm">
+          <div class="form-row">
+            <label for="form-name">Votre nom complet</label>
+            <input type="text" id="form-name" name="from_name" placeholder="Ex : Kofi Mensah" required>
+          </div>
+          <div class="form-row">
+            <label for="form-phone">WhatsApp / Téléphone</label>
+            <input type="tel" id="form-phone" name="from_phone" placeholder="+229 / +225 / +228 ..." required>
+          </div>
+          <div class="form-row">
+            <label for="form-email">Email (optionnel)</label>
+            <input type="email" id="form-email" name="from_email" placeholder="exemple@email.com">
+          </div>
+          <div class="form-row">
+            <label for="form-type">Type de projet</label>
+            <select id="form-type" name="project_type" required>
+              <option value="">— Choisir —</option>
+              <option>Site vitrine</option>
+              <option>Boutique e-commerce</option>
+              <option>Branding complet</option>
+              <option>Portfolio professionnel</option>
+              <option>Automatisation IA / WhatsApp</option>
+              <option>Plateforme digitale</option>
+              <option>Accompagnement digital</option>
+              <option>Autre</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="form-message">Décrivez votre besoin</label>
+            <textarea id="form-message" name="message" placeholder="Parlez-nous de votre activité, vos objectifs, votre budget estimé..." required></textarea>
+          </div>
+          <div style="position:absolute;left:-9999px;top:-9999px" aria-hidden="true">
+            <label for="form-website">Ne pas remplir</label>
+            <input type="text" id="form-website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+          <button type="submit" class="btn-wa" style="width:100%;justify-content:center;border:none;cursor:pointer">
+            💬 Envoyer le message
+          </button>
+          <div id="formStatus" style="margin-top:12px;font-size:0.85rem;text-align:center;display:none"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-mark">S</span>
+        SOG Digital Studio
+      </a>
+      <p>Des solutions digitales pour booster vos ventes. Nous transformons les entreprises locales en marques digitales modernes et performantes.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">Sites Web</a></li>
+        <li><a href="#services">E-commerce</a></li>
+        <li><a href="#pricing">Tarifs</a></li>
+        <li><a href="#services">Branding</a></li>
+        <li><a href="#services">Automatisations IA</a></li>
+        <li><a href="#services">UI/UX Design</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Studio</h4>
+      <ul>
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#pricing">Tarifs</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="blog/index.html">Guides & Blog</a></li>
+        <li><a href="checklist.html">Checklist gratuite</a></li>
+        <li><a href="#testimonials">Témoignages</a></li>
+        <li><a href="https://wa.me/2290148411414" target="_blank">WhatsApp</a></li>
+        <li><a href="mailto:alexandresognon69@gmail.com">Email</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© <span id="year"></span> SOG Digital Studio — Alexandre SOGNON. Tous droits réservés.</div>
+    <div class="footer-social">
+      <a href="https://wa.me/2290148411414" target="_blank" class="social-btn" title="WhatsApp" aria-label="Contactez-nous sur WhatsApp">💬</a>
+      <a href="mailto:alexandresognon69@gmail.com" class="social-btn" title="Email" aria-label="Envoyez-nous un email">✉️</a>
+      <a href="https://www.facebook.com/profile.php?id=61573477854205" target="_blank" class="social-btn" title="Facebook" aria-label="Suivez-nous sur Facebook">📘</a>
+    </div>
+  </div>
+</footer>
+
+<!-- CHATBOT SOG -->
+<button class="chat-fab" id="chatFab" aria-label="Ouvrir SOG Bot, assistant IA">
+  🤖
+  <span class="fab-dot" aria-hidden="true"></span>
+</button>
+<div class="chat-panel" id="chatPanel" role="dialog" aria-label="SOG Bot — assistant virtuel">
+  <div class="chat-header">
+    <div class="chat-avatar">SB</div>
+    <div class="chat-header-info">
+      <div class="chat-header-name">SOG Bot</div>
+      <div class="chat-header-status">Assistant IA · en ligne</div>
+    </div>
+    <button class="chat-close" id="chatClose" aria-label="Fermer">✕</button>
+  </div>
+  <div class="chat-body" id="chatBody">
+    <div class="chat-msg bot">Bonjour 👋 Je suis <strong>SOG Bot</strong>, l'assistant de SOG Digital Studio. Tarifs, délais, services… posez votre question !</div>
+  </div>
+  <div class="chat-quick" id="chatQuick">
+    <button type="button" data-q="Quels sont vos tarifs ?">💰 Tarifs</button>
+    <button type="button" data-q="Quels sont vos délais ?">⏱️ Délais</button>
+    <button type="button" data-q="Quels services proposez-vous ?">🛠️ Services</button>
+    <button type="button" data-q="Je veux un devis">📩 Devis</button>
+  </div>
+  <form class="chat-input" id="chatForm">
+    <input type="text" id="chatInput" placeholder="Écrivez votre question…" autocomplete="off" aria-label="Message">
+    <button type="submit" aria-label="Envoyer">➤</button>
+  </form>
+</div>
+
+<script>
+// Year dynamique
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// Theme toggle
+const themeToggle = document.getElementById('themeToggle');
+const savedTheme = localStorage.getItem('theme');
+if (savedTheme === 'light') document.documentElement.classList.add('light-theme');
+themeToggle.addEventListener('click', () => {
+  document.documentElement.classList.toggle('light-theme');
+  localStorage.setItem('theme', document.documentElement.classList.contains('light-theme') ? 'light' : 'dark');
+});
+
+// Cursor glow
+const glow = document.getElementById('cursorGlow');
+document.addEventListener('mousemove', e => {
+  glow.style.left = e.clientX + 'px';
+  glow.style.top = e.clientY + 'px';
+});
+
+// Hamburger
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+hamburger.addEventListener('click', () => {
+  mobileMenu.classList.toggle('open');
+});
+hamburger.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); mobileMenu.classList.toggle('open'); }
+});
+function closeMobile() {
+  mobileMenu.classList.remove('open');
+}
+
+// Scroll reveal
+const reveals = document.querySelectorAll('.reveal');
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => {
+        entry.target.classList.add('visible');
+      }, (Array.from(reveals).indexOf(entry.target) % 4) * 80);
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+reveals.forEach(el => revealObserver.observe(el));
+
+// Skill bars animation
+const skillBars = document.querySelectorAll('.skill-bar-fill');
+const barObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const fill = entry.target;
+      fill.style.width = fill.dataset.width;
+      barObserver.unobserve(fill);
+    }
+  });
+}, { threshold: 0.5 });
+skillBars.forEach(bar => barObserver.observe(bar));
+
+// Counter animation
+function animateCount(el, target) {
+  let start = 0;
+  const duration = 1800;
+  const step = (timestamp) => {
+    if (!start) start = timestamp;
+    const progress = Math.min((timestamp - start) / duration, 1);
+    const eased = 1 - Math.pow(1 - progress, 3);
+    el.textContent = Math.floor(eased * target) + '+';
+    if (progress < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+const countEls = document.querySelectorAll('[data-count]');
+const countObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      animateCount(entry.target, parseInt(entry.target.dataset.count));
+      countObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.5 });
+countEls.forEach(el => countObserver.observe(el));
+
+// Nav scroll effect
+window.addEventListener('scroll', () => {
+  const nav = document.querySelector('nav');
+  nav.style.background = window.scrollY > 60 ? 'rgba(5,5,5,0.92)' : 'rgba(5,5,5,0.7)';
+  if (document.documentElement.classList.contains('light-theme')) {
+    nav.style.background = window.scrollY > 60 ? 'rgba(248,249,252,0.95)' : 'rgba(248,249,252,0.85)';
+  }
+});
+
+// GA4 events (délégation)
+function track(name, params){ if (typeof gtag === 'function') gtag('event', name, params || {}); }
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a');
+  if (!a) return;
+  const href = a.getAttribute('href') || '';
+  if (href.includes('wa.me')) track('click_whatsapp', { location: a.closest('section')?.id || 'nav' });
+  else if (href.includes('netlify.app')) track('click_project_link', { project: href });
+  else if (a.classList.contains('social-btn')) track('click_social', { network: href.includes('facebook') ? 'facebook' : 'email' });
+});
+
+// EmailJS form submission
+emailjs.init({ publicKey: 'mYWa9hvDiefcVm3aS' });
+const contactForm = document.getElementById('contactForm');
+const formStatus = document.getElementById('formStatus');
+contactForm.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const honeypot = contactForm.querySelector('#form-website');
+  if (honeypot && honeypot.value.trim() !== '') {
+    formStatus.style.display = 'block';
+    formStatus.style.color = '#ef4444';
+    formStatus.textContent = '✗ Erreur. Écrivez-nous sur WhatsApp.';
+    return;
+  }
+  track('form_submit_start', { project_type: document.getElementById('form-type').value });
+  formStatus.style.display = 'block';
+  formStatus.style.color = 'var(--gray-light)';
+  formStatus.textContent = 'Envoi en cours...';
+  emailjs.sendForm('service_18wvdsk', 'template_sog', contactForm)
+    .then(() => {
+      track('form_submit_success');
+      formStatus.style.color = '#22c55e';
+      formStatus.textContent = '✓ Message envoyé ! Nous vous répondrons sous 2h.';
+      contactForm.reset();
+    })
+    .catch(() => {
+      track('form_submit_error');
+      formStatus.style.color = '#ef4444';
+      formStatus.textContent = '✗ Erreur. Écrivez-nous sur WhatsApp.';
+    });
+});
+
+// FAQ accordion
+document.querySelectorAll('.faq-question').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+    btn.setAttribute('aria-expanded', !isOpen);
+  });
+});
+
+// SOG Bot (démo IA — règles locales)
+const chatFab = document.getElementById('chatFab');
+const chatPanel = document.getElementById('chatPanel');
+const chatBody = document.getElementById('chatBody');
+const chatForm = document.getElementById('chatForm');
+const chatInput = document.getElementById('chatInput');
+chatFab.addEventListener('click', () => {
+  chatPanel.classList.toggle('open');
+  if (chatPanel.classList.contains('open')) chatInput.focus();
+  track('chat_open');
+});
+document.getElementById('chatClose').addEventListener('click', () => chatPanel.classList.remove('open'));
+
+const botRules = [
+  { k: ['tarif','prix','coûte','cout','combien','budget','fcfa'], a: 'Trois formules : <strong>Vitrine Pro</strong> 250k–350k FCFA (3-7 j), <strong>E-commerce</strong> 600k–900k FCFA (2-4 sem.), <strong>Sur-mesure & Apps</strong> dès 1M FCFA. Devis gratuit en 24h. Voir la section <a href="#pricing">Tarifs</a>.' },
+  { k: ['délai','delai','temps','rapide','quand','livraison','vite'], a: 'Livraison en <strong>3 à 7 jours</strong> pour un site vitrine, <strong>2 à 4 semaines</strong> pour un e-commerce. On respecte toujours les délais convenus ⚡' },
+  { k: ['service','propose','faites','offre','pouvez'], a: 'Sites web, e-commerce, branding, UI/UX, apps mobiles (Flutter / React Native / Kotlin), plateformes SaaS, automatisations IA et accompagnement digital.' },
+  { k: ['devis','contact','whatsapp','appeler','joindre','parler','discut'], a: 'Le plus simple : <a href="https://wa.me/2290148411414" target="_blank">WhatsApp +229 01 48 41 14 14</a> — réponse sous 2h. Ou remplissez le <a href="#contact">formulaire de contact</a>.' },
+  { k: ['ia','chatbot','automatis','bot','intelligence'], a: 'Nous déployons des chatbots WhatsApp, qualification de leads automatique et process métier automatisés. C\'est d\'ailleurs grâce à une telle automatisation que je vous réponds ici 🤖' },
+  { k: ['app','mobile','flutter','android','ios','kotlin','react native'], a: 'Oui ! Apps multi-plateformes avec <strong>Flutter</strong> ou <strong>React Native</strong>, et Android natif en <strong>Kotlin / Jetpack Compose</strong>. Une app, deux stores.' },
+  { k: ['e-commerce','boutique','vente','magasin','panier','momo','mobile money'], a: 'Boutiques en ligne avec panier, paiement <strong>MTN / Moov Mobile Money</strong>, gestion stocks et tableau de bord vendeur. Pack E-commerce : 600k–900k FCFA.' },
+  { k: ['paiement','payer','acompte','moov','mtn','virement'], a: 'Mobile Money (MTN, Moov), virement bancaire, paiement en plusieurs fois. <strong>Acompte 50 %</strong> au démarrage, solde à la livraison.' },
+  { k: ['bonjour','salut','hello','coucou','bonsoir'], a: 'Bonjour ! 😊 Comment puis-je vous aider aujourd\'hui ?' },
+  { k: ['merci','super','parfait','génial'], a: 'Avec plaisir ! N\'hésitez pas si vous avez d\'autres questions 🙌' },
+  { k: ['portfolio','réalis','projet','exemple','client'], a: 'Découvrez nos réalisations live dans la section <a href="#projects">Projets</a> : Aïcha Store, SOG Market, Pulse X9…' },
+  { k: ['où','ou','adresse','cotonou','bénin','benin','loge'], a: 'Basés à <strong>Cotonou (Bénin)</strong>, nous accompagnons des clients partout au Golfe de Guinée : Togo, Ghana, Nigeria, Sénégal, Côte d\'Ivoire.' },
+  { k: ['ia','ai'], a: 'Nos expertises IA : chatbots intelligents, réponses automatiques WhatsApp, qualification des leads, automatisations n8n/Make. Devis sur mesure dès 1M FCFA.' },
+  { k: ['flutter'], a: 'Flutter / Dart : apps iOS & Android performantes, design sur mesure, déploiement rapide sur les deux stores.' },
+  { k: ['react'], a: 'React Native / Expo : code unique, expérience native, intégrations avancées (paiement, notifications, API).' },
+  { k: ['kotlin'], a: 'Kotlin & Jetpack Compose : apps Android natives, performance maximale, architecture clean, Material 3.' },
+  { k: ['saas','plateforme','dashboard'], a: 'Plateformes SaaS avec Next.js, Supabase, Stripe : dashboards temps réel, multi-utilisateurs, paiements intégrés.' },
+  { k: ['seo','référenc','google'], a: 'SEO intégré dès la conception : structure, balises, vitesse, données structurées + SEO local Cotonou / Bénin.' },
+  { k: ['branding','logo','identité','charte'], a: 'Branding complet : logo, charte graphique, identité visuelle forte et mémorable qui inspire confiance.' },
+  { k: ['bug','problème','erreur','ne marche'], a: 'Décrivez le souci ici ou écrivez direct sur <a href="https://wa.me/2290148411414" target="_blank">WhatsApp</a> — on regarde ça ensemble.' },
+];
+
+function botAnswer(text) {
+  const t = (text || '').toLowerCase();
+  for (const r of botRules) {
+    if (r.k.some(k => t.includes(k))) return r.a;
+  }
+  return 'Merci pour votre message ! Pour une réponse précise sur votre projet, écrivez-nous sur <a href="https://wa.me/2290148411414" target="_blank">WhatsApp</a> ou passez par le <a href="#contact">formulaire</a>. Alexandre répond sous 2h ⏱️';
+}
+
+function addMsg(text, who) {
+  const d = document.createElement('div');
+  d.className = 'chat-msg ' + who;
+  d.innerHTML = text;
+  chatBody.appendChild(d);
+  chatBody.scrollTop = chatBody.scrollHeight;
+}
+
+function botReply(userText) {
+  const typing = document.createElement('div');
+  typing.className = 'chat-typing';
+  typing.innerHTML = '<span></span><span></span><span></span>';
+  chatBody.appendChild(typing);
+  chatBody.scrollTop = chatBody.scrollHeight;
+  setTimeout(() => {
+    typing.remove();
+    addMsg(botAnswer(userText), 'bot');
+    track('chat_message', { q: userText.slice(0, 80) });
+  }, 600 + Math.random() * 500);
+}
+
+chatForm.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const v = chatInput.value.trim();
+  if (!v) return;
+  addMsg(v.replace(/</g,'&lt;'), 'user');
+  chatInput.value = '';
+  botReply(v);
+});
+document.getElementById('chatQuick').addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-q]');
+  if (!b) return;
+  const q = b.dataset.q;
+  addMsg(q, 'user');
+  botReply(q);
+});
+</script>
+</body>
+</html>
