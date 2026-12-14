@@ -4,7 +4,7 @@
   "private": true,
   "description": "Site vitrine SOG Digital Studio — Alexandre SOGNON",
   "scripts": {
-    "lint": "htmlhint \"*.html\" \"blog/*.html\"",
+    "lint": "node node_modules/htmlhint/dist/cli/htmlhint.js \"*.html\" \"blog/*.html\"",
     "test": "playwright test",
     "test:ui": "playwright test --ui",
     "serve": "npx --yes serve . -l 8080"
