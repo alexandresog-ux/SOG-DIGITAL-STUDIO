@@ -111,3 +111,48 @@ Alexandre
 | Réponse | Oui / Non / En attente |
 | Devis envoyé | Oui / Non |
 | Statut | Lead / Devis / Gagné / Perdu |
+
+---
+
+## Activation WhatsApp Business (P0.5) — ~1 h, une fois
+
+Les 3 templates ci-dessus sont les livrables « prêts » ; voici l'activation sur le téléphone.
+
+### 1. Profil (WhatsApp Business gratuit, Play Store / App Store)
+- Nom : **SOG Digital Studio**
+- Description : *Sites web, e-commerce & automatisation IA — Cotonou. Devis sous 24h.*
+- Adresse : Cotonou, Bénin · Horaires : Lun–Sam 8h–19h
+- Lien du site : `https://sog-digital-studio.netlify.app`
+- Photo : `Logo_circulaire_SOG_Digital_Studio.png`
+
+### 2. Messages d'accueil (Business tools → Greeting message / Away message)
+- **Accueil** : `Bonjour ! Bienvenue chez SOG Digital Studio 👋 Décrivez votre projet en quelques mots, je réponds sous 2h ouvrées avec une première fourchette de prix.`
+- **Hors horaires** : `Merci pour votre message ! Je réponds demain matin dès 8h. En attendant, voici nos formules : Vitrine dès 250 000 FCFA · E-commerce dès 600 000 FCFA.`
+
+### 3. Quick replies (raccourcis → coller les templates d'un clic)
+| Raccourci | Contenu |
+|-----------|---------|
+| `/j0` | Modèle **J+0 — Réponse initiale** (ci-dessus) |
+| `/j2` | Modèle **J+2 — Relance 1** |
+| `/j5` | Modèle **J+5 — Preuve sociale** |
+| `/offre` | Les 3 formules + lien checklist gratuite |
+
+### 4. Catalogue (Business tools → Catalogue) — à jour
+| Produit | Prix | Description courte |
+|---------|------|--------------------|
+| Vitrine Pro | 250 000 – 350 000 FCFA | Site vitrine 5-8 pages, mobile-first, livraison 3-7 j |
+| E-commerce | 600 000 – 900 000 FCFA | Boutique en ligne, Mobile Money, gestion commandes |
+| Sur-mesure & Apps | dès 1 000 000 FCFA | Plateformes, automatisations IA, apps sur mesure |
+
+Lien catalogue à coller dans les relances : WhatsApp → Partager → lien du catalogue.
+
+### 5. Labels de suivi (Business tools → Labels)
+Créer : `Lead`, `Devis envoyé`, `Gagné`, `Perdu` — coller aux colonnes du tableau Google Sheets.
+
+### 6. Vérification finale
+- [ ] Profil complet (photo, description, site)
+- [ ] Greeting + Away messages actifs
+- [ ] 4 quick replies testés (envoi à soi-même)
+- [ ] 3 produits au catalogue avec prix
+- [ ] 4 labels créés
+- [ ] Séquence J+0/J+2/J+5 exécutée sur les 5 premiers leads
