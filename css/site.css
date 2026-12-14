@@ -1114,6 +1114,16 @@ section { position: relative; z-index: 2; }
 }
 .form-row textarea { height: 100px; }
 .form-row select option { background: var(--ink-mid); }
+/* Honeypot anti-spam : masqué aux humains, présent dans le DOM pour les bots */
+label[for="form-website"],
+#form-website {
+  position: absolute;
+  visibility: hidden;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  margin: 0;
+}
 
 
 footer {
