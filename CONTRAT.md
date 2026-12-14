@@ -3,6 +3,12 @@
 **SOG Digital Studio — Alexandre SOGNON**
 Modèle à adapter avant chaque signature. Ne pas utiliser sans relecture pour les montants > 1 000 000 FCFA ou les clients institutionnels.
 
+> ⚠️ **Statut juridique — P0.3** : modèle de travail **non validé par un juriste**.
+> Faire relire par un avocat/juriste béninois **avant tout usage en conditions réelles**, en priorité :
+> les montants > 1 000 000 FCFA, les clients institutionnels, et les clauses
+> propriété intellectuelle / responsabilité / annulation.
+> La checklist « signature » en fin de fichier ne remplace pas cette relecture.
+
 ---
 
 ## PROPOSITION COMMERCIALE (modèle)
@@ -52,6 +58,7 @@ Création de ____________ selon le périmètre ci-dessous.
 4. **Annulation** : l'acompte reste acquis si annulation après démarrage.
 5. **Litiges** : droit béninois, médiation amiable préalable.
 6. **Paiement** : Mobile Money (MTN/Moov), virement — facture émise.
+7. **Données personnelles** : les données du client collectées pour l'exécution du contrat (identité, contact, contenus fournis) sont utilisées uniquement pour la preuve, le suivi et la facturation — conformément à la LOI n° 2017-20 du 20 avril 2018 (protection des données personnelles, Bénin). Conservation : durée de la relation + obligations comptables. Voir aussi `mentions-legales.html` § 4.
 
 ### Signatures
 
@@ -98,6 +105,7 @@ _________________________________
 - [ ] Prix, délai et périmètre remplis sans blanc
 - [ ] Formule et options cochées
 - [ ] Acompte 50 % rappelé
+- [ ] **Relecture juriste OK** si montant > 1 000 000 FCFA ou client institutionnel (voir disclaimer en tête)
 - [ ] Confidentialité si client le demande (case à ajouter)
 - [ ] Copie PDF envoyée + accusé de réception
 - [ ] Entré dans le suivi (voir RELANCE.md / pipeline)
