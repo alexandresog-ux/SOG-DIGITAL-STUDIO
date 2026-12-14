@@ -19,8 +19,8 @@
   --border: rgba(255,255,255,0.08);
   --border-hover: rgba(59,130,246,0.35);
 
-  --font-display: 'Syne', sans-serif;
-  --font-body: 'DM Sans', sans-serif;
+  --font-display: 'Sora', sans-serif;
+  --font-body: 'Inter', sans-serif;
 
   --radius-sm: 8px;
   --radius: 16px;
@@ -154,14 +154,12 @@ nav {
   align-items: center;
   gap: 10px;
 }
-.nav-logo .logo-mark {
-  width: 30px; height: 30px;
-  background: linear-gradient(135deg, var(--blue), var(--neon));
-  border-radius: 8px;
-  display: grid; place-items: center;
-  font-size: 0.75rem; font-weight: 800;
-  color: var(--ink);
+.nav-logo img {
+  width: 34px; height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
   flex-shrink: 0;
+  box-shadow: 0 0 14px rgba(59,130,246,0.35);
 }
 .nav-links {
   display: flex; gap: 36px; list-style: none;
@@ -215,6 +213,22 @@ section { position: relative; z-index: 2; }
   padding-top: 100px;
   overflow: hidden;
 }
+#hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(100deg, rgba(5,5,8,0.97) 0%, rgba(5,5,8,0.93) 38%, rgba(5,5,8,0.72) 64%, rgba(5,5,8,0.48) 100%),
+    url("../banniere-sog.jpg") center / cover no-repeat;
+  z-index: 0;
+}
+@media (max-width: 768px) {
+  #hero::before {
+    background:
+      linear-gradient(180deg, rgba(5,5,8,0.96), rgba(5,5,8,0.92)),
+      url("../banniere-sog.jpg") center / cover no-repeat;
+  }
+}
 
 .hero-orb {
   position: absolute;
@@ -240,6 +254,8 @@ section { position: relative; z-index: 2; }
 @keyframes orbFade { to { opacity: 1; } }
 
 .hero-inner {
+  position: relative;
+  z-index: 1;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 60px;
@@ -414,12 +430,6 @@ section { position: relative; z-index: 2; }
   box-shadow: 0 0 30px var(--blue-glow);
   overflow: hidden;
 }
-.hero-avatar img, .chat-avatar img {
-  width: 100%; height: 100%;
-  object-fit: cover;
-  border-radius: 50%;
-  display: block;
-}
 .hero-card-name { font-family: var(--font-display); font-size: 1rem; font-weight: 700; }
 .hero-card-title { font-size: 0.75rem; color: var(--gray-light); margin-top: 2px; }
 
@@ -586,15 +596,6 @@ section { position: relative; z-index: 2; }
   width: 300px; height: 300px;
   background: radial-gradient(circle, var(--blue-glow), transparent 70%);
   border-radius: 50%;
-}
-.about-image-frame::after {
-  content: '';
-  position: absolute;
-  right: -30px; bottom: -30px;
-  width: 200px; height: 200px;
-  background: url("../logo-sog.png") center / contain no-repeat;
-  opacity: 0.07;
-  pointer-events: none;
 }
 
 .about-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
@@ -998,8 +999,8 @@ section { position: relative; z-index: 2; }
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(135deg, rgba(5,5,8,0.88), rgba(5,5,8,0.80)),
-    url("../banniere-sog.jpg") center / cover no-repeat;
+    linear-gradient(135deg, rgba(59,130,246,0.10), rgba(59,130,246,0.02) 55%, transparent),
+    var(--ink-soft);
   border-top: 1px solid rgba(59,130,246,0.15);
   border-bottom: 1px solid rgba(59,130,246,0.15);
 }
