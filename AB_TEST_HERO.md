@@ -23,7 +23,7 @@
 > Un site qui convertit en 3 à 7 jours — pas en 3 mois.
 
 **Sous-titre** :  
-> Vitrines, boutiques et automatisations livrées clés en main pour les PME d'Afrique de l'Ouest. Devis gratuit sous 24h.
+> Vitrines, boutiques et automatisations livrées clés en main pour les entreprises ambitieuses, partout dans le monde. Devis gratuit sous 24h.
 
 **CTA** : 💬 Obtenir mon devis gratuit · Voir les tarifs
 

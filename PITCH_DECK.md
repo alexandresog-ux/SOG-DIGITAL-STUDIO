@@ -14,7 +14,7 @@ alexandresognon69@gmail.com · +229 01 48 41 14 14
 ---
 
 ## Slide 2 — Le problème
-- Les PME d'Afrique de l'Ouest vendent sur WhatsApp/Instagram **sans vitrine crédible**
+- Les PME vendent sur WhatsApp/Instagram **sans vitrine crédible**
 - Agences locales **chères, lentes, opaques** · freelances **instables**
 - Résultat : leads perdus, image faible, croissance plafonnée
 
@@ -23,7 +23,7 @@ alexandresognon69@gmail.com · +229 01 48 41 14 14
 ---
 
 ## Slide 3 — La solution
-**Un studio digital full-stack** pour les entreprises locales :
+**Un studio digital full-stack** pour les entreprises ambitieuses, partout dans le monde :
 - Sites vitrines & e-commerce qui **convertissent**
 - Branding & UI/UX premium
 - Automatisations IA & chatbots WhatsApp
@@ -34,9 +34,9 @@ alexandresognon69@gmail.com · +229 01 48 41 14 14
 ## Slide 4 — Marché
 | Zone | Priorité |
 |------|----------|
-| Cotonou / Bénin | Base |
-| Lomé, Abidjan, Accra | Expansion CEDEAO |
-| Afrique francophone | Scale (SaaS, apps) |
+| Monde entier (remote : Europe, Amérique, Afrique) | Base — WhatsApp/email/visio |
+| Cotonou / Bénin | Ancrage local, preuves & réseau |
+| Afrique francophone & CEDEAO | Scale (SaaS, apps) |
 
 **ICP** : PME 1–20 salariés · CA 2M–500M FCFA · budget digital 250k–1M FCFA  
 **Canal** : WhatsApp-first (habitude marché).
