@@ -102,3 +102,39 @@ Sites vitrines, boutiques en ligne et automatisations IA — livrés en 3 à 30 
 ## 8. Différenciation (one-liner pitch)
 
 > « Là où les grandes agences facturent 3× plus et mettent 3 mois, nous livrons en 3 semaines un site qui convertit — avec un interlocuteur unique qui répond sur WhatsApp. »
+
+---
+
+## 9. Mise à l'échelle (quand recruter · quoi scaler · quel palier pousser)
+
+### 9.1 Les3 paliers
+
+| Palier | Seuil de déclencheur (constaté 2 mois de suite) | Action |
+|---|---|---|
+| **P0 — Solo** (maintenant) | < 4 projets/mois · récurrent < 50k/mois | Aucun recrutement. Industrialiser : templates, CI, checklist livraison. |
+| **P1 — Solo + renfort** | ≥ 6 projets/mois **ou** délai d'attente > 2 semaines **ou** récurrent ≥ 150k/mois | **1 freelance** (dev front ou rédaction SEO) à la tâche, pas en CDI. Vous gardez : vente, cadrage, design final, relation client. |
+| **P2 — Micro-agence** | ≥ 10 projets/mois **ou** récurrent ≥ 400k/mois sur 3 mois | **1 alternant/VF** en production + sous-traitance design régulière. Vous passez : commercial + architecture + qualité. |
+
+> Règle d'or : **on recrute sur le récurrent, pas sur le ponctuel.** Un mois de 8 projets sans abonnement ne justifie aucun poste.
+
+### 9.2 Quel canal scaler (et lequel non)
+
+| Canal | Scalabilité | Décision |
+|---|---|---|
+| **Blog / SEO** | ★★★ — passif, cumulatif, coûte seulement du temps | **Scaler en priorité** : 1 article/mois → 2 dès P1. |
+| **Relance & upsell récurrent** | ★★★ — automatique (`RELANCE.md`), 0 coût | **Scaler d'abord** : le plus fort ROI. |
+| **Témoignages / preuve sociale** | ★★ — se génère après chaque livraison | Systématiser : formulaire auto à J+7. |
+| **Réseaux sociaux** | ★★ — régularité > volume | Maintenir 2 posts/semaine, pas plus. |
+| **WhatsApp volume** | ★ — 1 personne ne traite pas > 30 conversations/j sérieusement | **Ne pas pousser** avant P1 : prioriser la qualité de réponse. |
+| **Pub payante** | ★ — brûle du cash avant récurrence | **Attendre P2** (budget max 10 % du CA). |
+
+### 9.3 Quel palier pousser (priorité de revenus)
+
+1. **E-commerce** (600–900k) : ticket moyen ×2 pour le même effort de vente → pousser dès maintenant (upsell vitrine → boutique).
+2. **Récurrent** (maintenance/SEO 25–100k/mois) : propose **systématiquement** à chaque livraison — c'est le socle qui rend le recrutement possible.
+3. **Sur-mesure** (dès 1M) : ne prospecter qu'après P1, avec portfolio solide.
+
+### 9.4 Anti-patterns (ne pas faire)
+- Recruter un commercial avant d'avoir un process de production qui tient.
+- Empiler les fonctionnalités « au cas où » au lieu de répéter ce qui vend (vitrine → e-com → sur-mesure).
+- Descendre en prix pour remplir le calendrier — scaler = **hausser le récurrent**, pas baisser le ticket.
