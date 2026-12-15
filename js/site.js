@@ -156,7 +156,7 @@ document.querySelectorAll('.faq-question').forEach(btn => {
   });
 });
 
-// SOG Bot (démo IA — règles locales)
+// SOG Bot (assistant par règles — décision : pas de LLM, voir AI_DECISION.md)
 const chatFab = document.getElementById('chatFab');
 const chatPanel = document.getElementById('chatPanel');
 const chatBody = document.getElementById('chatBody');
