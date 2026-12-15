@@ -54,12 +54,19 @@ alexandresognon69@gmail.com · +229 01 48 41 14 14
 
 ---
 
-## Slide 6 — Traction (à remplir avec chiffres réels)
-- [ ] Projets livrés : ____ (ex. 6+ en production)
-- [ ] Leads / mois : ____
-- [ ] Taux de conversion WhatsApp : ____
-- [ ] CA cumulé : ____
-- **Preuves** : captures Aïcha Store, SOG Market, témoignages clients.
+## Slide 6 — Traction (chiffres réels · décembre 2026)
+**Vérifiables aujourd'hui**
+- **3 projets en production live** : Aïcha Store · SOG Market (+ Dashboard Seller) · Pulse X9 — liens cliquables dans le portfolio
+- **Preuve de méthode** : études de cas avant/après chiffrés · 2 témoignages résultats intégrés au site
+- **Actifs d'acquisition** : 6 guides SEO publiés · site + chatbot + CRM opérationnels
+- **Exécution** : 20 tests E2E verts, CI GitHub Actions, GA4 branché (G-NDEDPK1FCH)
+
+**À mesurer dès le lancement (colonnes CRM + GA4 — à remplir à J+30)**
+- [ ] Leads / mois : ____ (cible ≥ 15 WA + 8 formulaire — `STRATEGIE.md` §7)
+- [ ] Taux de conversion lead : ____ (cible ≥ 3 %)
+- [ ] CA cumulé : ____ · clients signés : ____ (cible 2–4/mois)
+
+**Preuves** : captures Aïcha Store, SOG Market, témoignages clients (section Avis du site).
 
 ---
 
