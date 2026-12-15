@@ -14,7 +14,7 @@
   --neon: #00d4ff;
   --neon-dim: rgba(0,212,255,0.12);
   --gold: #f0c040;
-  --gray: #6b7280;
+  --gray: #7d8593;
   --gray-light: #9ca3af;
   --border: rgba(255,255,255,0.08);
   --border-hover: rgba(59,130,246,0.35);
@@ -175,7 +175,7 @@ nav {
 .nav-links a:hover { color: var(--white); }
 
 .nav-cta {
-  background: var(--blue);
+  background: #2563eb;
   color: var(--white);
   border: none;
   border-radius: 99px;
@@ -192,7 +192,7 @@ nav {
   box-shadow: 0 0 24px var(--blue-glow);
 }
 .nav-cta:hover {
-  background: var(--blue-bright);
+  background: #1d4ed8;
   transform: translateY(-1px);
   box-shadow: 0 0 40px var(--blue-glow);
 }
@@ -338,7 +338,7 @@ section { position: relative; z-index: 2; }
   display: inline-flex;
   align-items: center;
   gap: 9px;
-  background: var(--blue);
+  background: #2563eb;
   color: var(--white);
   border: none;
   border-radius: 99px;
@@ -1441,6 +1441,9 @@ footer {
 
 
 @media (max-width: 900px) {
+  /* perf : le blur GPU est coûteux sur mobile — fond opaque équivalent */
+  nav { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(5,5,8,0.97); }
+  .mobile-menu { backdrop-filter: none; -webkit-backdrop-filter: none; }
   .nav-links { display: none; }
   .hamburger { display: flex; }
   .hero-inner { grid-template-columns: 1fr; gap: 50px; }

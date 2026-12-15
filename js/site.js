@@ -101,10 +101,22 @@ document.addEventListener('click', (e) => {
   else if (a.classList.contains('social-btn')) track('click_social', { network: href.includes('facebook') ? 'facebook' : 'email' });
 });
 
-// EmailJS form submission
-emailjs.init({ publicKey: 'mYWa9hvDiefcVm3aS' });
+// EmailJS : chargé paresseusement au premier focus du formulaire (perf — hors chemin critique)
+let emailjsReady = null;
+function loadEmailJS() {
+  if (emailjsReady) return emailjsReady;
+  emailjsReady = new Promise((resolve, reject) => {
+    const s = document.createElement('script');
+    s.src = 'https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js';
+    s.onload = () => { emailjs.init({ publicKey: 'mYWa9hvDiefcVm3aS' }); resolve(); };
+    s.onerror = () => reject(new Error('emailjs load failed'));
+    document.head.appendChild(s);
+  });
+  return emailjsReady;
+}
 const contactForm = document.getElementById('contactForm');
 const formStatus = document.getElementById('formStatus');
+contactForm.addEventListener('focusin', () => { loadEmailJS().catch(() => {}); }, { once: true });
 contactForm.addEventListener('submit', (e) => {
   e.preventDefault();
   const honeypot = contactForm.querySelector('#form-website');
@@ -118,7 +130,8 @@ contactForm.addEventListener('submit', (e) => {
   formStatus.style.display = 'block';
   formStatus.style.color = 'var(--gray-light)';
   formStatus.textContent = 'Envoi en cours...';
-  emailjs.sendForm('service_18wvdsk', 'template_sog', contactForm)
+  loadEmailJS()
+    .then(() => emailjs.sendForm('service_18wvdsk', 'template_sog', contactForm))
     .then(() => {
       track('form_submit_success');
       formStatus.style.color = '#22c55e';

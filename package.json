@@ -11,6 +11,7 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.49.0",
-    "htmlhint": "^1.1.4"
+    "htmlhint": "^1.1.4",
+    "lighthouse": "^13.8.0"
   }
 }

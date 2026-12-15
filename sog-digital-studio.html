@@ -34,17 +34,21 @@
   "serviceType": ["Création de sites web", "E-commerce", "Branding", "Automatisations IA", "UI/UX Design", "Portfolios", "Plateformes digitales", "Accompagnement digital"]
 }
 </script>
-<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-<!-- GA4 : Measurement ID G-NDEDPK1FCH -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-NDEDPK1FCH"></script>
+<!-- EmailJS chargé paresseusement au focus du formulaire (voir js/site.js) -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-NDEDPK1FCH');
+  // GA4 : script tiers chargé après `load` — hors du chemin critique de rendu
+  window.addEventListener('load', function () {
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-NDEDPK1FCH';
+    document.head.appendChild(s);
+  });
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
@@ -90,6 +94,7 @@
   <a href="https://wa.me/2290148411414" target="_blank" style="color:#25d366;border:none">💬 WhatsApp</a>
 </div>
 
+<main>
 <!-- HERO -->
 <section id="hero">
   <div class="hero-orb hero-orb-1"></div>
@@ -954,6 +959,8 @@
     </div>
   </div>
 </section>
+
+</main>
 
 <!-- FOOTER -->
 <footer>
