@@ -76,4 +76,56 @@ Voir `DEPLOY.md` (GitHub + Netlify import, GA4, Looker, KPI).
 ## 6. Tests
 
 - `tests/e2e.spec.js` : nav, FAQ, chatbot, honeypot, thème, menu mobile.
-- Lancer : `npx playwright install chromium` une fois, puis `npm test`.
+- Lancer : `node "node_modules\@playwright\test\cli.js" test` (Chrome système via `channel: 'chrome'` — pas d'installation Playwright requise ; `tests/server.js` démarre automatiquement).
+- HTML : `node "node_modules\htmlhint\dist\cli\htmlhint.js" <fichiers>` · Perf/a11y : `npx lighthouse <url> --only-categories=accessibility,performance,seo,best-practices`.
+
+---
+
+## 7. Architecture & flux (schéma 1 page)
+
+```
+ ACQUISITION                         SITE & OUTILS                        CONVERSION / DONNÉES
+ ───────────                         ─────────────                        ─────────────────────
+
+ Google (SEO, blog 6 guides)  ─┐
+ Réseaux sociaux               ─┼──▶  VISITEUR
+ Bouche-à-oreille / direct     ─┘        │
+                                         ▼
+                            ┌────────────────────────────────┐
+                            │  sog-digital-studio.html       │
+                            │  hébergé : Netlify (redirect /)│◀── GitHub (repo)
+                            │  CI : GitHub Actions           │◀──   └─ push → lint HTML
+                            │   ├─ htmlhint                  │       + E2E Playwright
+                            │   └─ e2e 20 tests (Chrome)     │       + Lighthouse (P0.7)
+                            └────────────────────────────────┘
+                              │        │          │          │
+              ┌───────────────┘        │          │          └────────────────┐
+              ▼                        ▼          ▼                           ▼
+       💬 WhatsApp              📝 Formulaire   🤖 SOG Bot             📊 GA4 (G-NDEDPK1FCH)
+       (229 01 48 41 14 14)    (honeypot ✓)    (règles js/site.js)     events : cta_click,
+              │                        │          │                      form_*, chat_open…
+              │                        ▼          │                             │
+              │               EmailJS (lazy,      │                             ▼
+              │                au 1er focus)       │                    Looker Studio
+              │                        │          │                    (BILAN_30J.md)
+              ▼                        ▼          ▼
+       ╔══════════════════════════════════════════════╗
+       ║  LEAD QUALIFIÉ — boîte mail gmail + WhatsApp ║
+       ╚══════════════════════════════════════════════╝
+              │
+              ▼
+       Relance J0/J2/J5 (RELANCE.md, WhatsApp Business)
+              │
+              ▼
+       Devis 24 h (PLAN_COMMERCIAL.md) → Contrat (CONTRAT.md)
+              │
+              ▼
+       Paiement acompte 50 % (Mobile Money / carte / virement) → Production → Livraison
+              │
+              ▼
+       Témoignage J+7 → maintenance récurrente (MAINTENANCE.md)
+
+ SURVEILLANCE : UptimeRobot (ping / toutes les 5 min) → alerte e-mail si site down
+```
+
+**Sources de vérité** : `netlify.toml` + `DEPLOY.md` (prod) · `js/site.js` (events GA4, EmailJS, chatbot) · `tests/` (qualité) · `BILAN_30J.md` / `LOOKER_SETUP.md` (mesure).
