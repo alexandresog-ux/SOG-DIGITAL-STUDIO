@@ -908,6 +908,19 @@ section { position: relative; z-index: 2; }
   overflow-wrap: break-word;
 }
 .testimonial-author { display: flex; align-items: center; gap: 12px; }
+.testimonial-metrics { display: flex; flex-wrap: wrap; gap: 8px; margin: -8px 0 24px; }
+.testimonial-metrics span {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--neon);
+  background: rgba(37, 99, 235, 0.12);
+  border: 1px solid rgba(37, 99, 235, 0.3);
+  border-radius: 999px;
+  padding: 4px 10px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+.testimonial-metrics strong { color: var(--white-80); }
 .author-avatar {
   width: 42px; height: 42px;
   border-radius: 50%;
